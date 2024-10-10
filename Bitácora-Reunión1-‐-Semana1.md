@@ -1,4 +1,4 @@
-# Bitácora de Reunión
+
 
 ## Encabezado
 - **Nombre del proyecto o tema**: [Nombre del proyecto]
