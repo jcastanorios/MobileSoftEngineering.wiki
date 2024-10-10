@@ -22,15 +22,15 @@ Orlando Giovanny Solarte Delgado | o.solarte@uniandes.edu.co
 
 ## Orden del día
 1. Presentación Equipo
-2. Desarrollo del contrato
+2. Creación del contrato
 3. Revisión alcance Inception
 5. Revisión de Product Back Log
 
-## Desarrollo
+## Desarrollo de la reunión
 ### 1. Presentación Equipo: 
    Dado que es la primera reunión, cada integrante se presenta brevemente informando su ciudad, perfil, cargo que desempeña.
 
-### 2. Desarrollo del contrato
+### 2. Creación del contrato
    El equipo crea los compromisos y metodología que regirán las reuniones del equipo
    Los acuerdos quedan en este [Link](https://github.com/jcastanorios/MobileSoftEngineering/wiki/Contrato-(Acuerdos)) 
 
@@ -40,7 +40,14 @@ Orlando Giovanny Solarte Delgado | o.solarte@uniandes.edu.co
 ### 4. Revisión de Product Back Log
    Se revisan las historias de Product Back Log y se definen las siguientes 8 historias de usuario. Se asigna un responsable del detalle.
    
-![image](https://github.com/user-attachments/assets/48228374-dd40-4b13-b0cf-8527a131646c)
+![image](https://github.com/user-attachments/assets/46f91cfd-bcf7-4139-888a-cbea9fd681b5)
 
+### 5. Varios
+   * Se define figma como herramienta de diseño para crear el prototipo navegable
+   * Se crea el repositorio de Github y la base inicial de la Wiki
+
+     
+## Próxima reunión
+   * Se programa reunión para el viernes 11 de octubre a las 7pm de manera virtual para hacer seguimiento a los avances de la entrega semana 1
 
 
