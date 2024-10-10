@@ -11,7 +11,7 @@
 
 ## Participantes
 Nombre | Correo Electrónico 
--- | -- | --
+-- | -- 
 Santiago Alvarez | s.alvarez112@uniandes.edu.co 
 Juan Gonzalo Castaño R | j.castanor@uniandes.edu.co 
 María Camila Martínez | mc.martinezm12@uniandes.edu.co 
