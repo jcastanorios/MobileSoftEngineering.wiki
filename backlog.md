@@ -1,6 +1,3 @@
-## Iteración 1
-
-#### Listado de historias de usuario en la sesión con Product Owner
 
 | Identificador  | Nombre               | Resumen     | Detalla      | Revisa      
 |----------------|----------------------|-----------------|------------------|------------------|
