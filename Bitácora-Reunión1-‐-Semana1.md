@@ -24,17 +24,17 @@ Orlando Giovanny Solarte Delgado | o.solarte@uniandes.edu.co
 1. Presentación Equipo
 2. Desarrollo del contrato
 3. Revisión alcance Inception
-4. Definición de Contratos
 5. Revisión de Product Back Log
 
 ## Desarrollo
-1. Presentación Equipo: 
+### 1. Presentación Equipo: 
    Dado que es la primera reunión, cada integrante se presenta brevemente informando su ciudad, perfil, cargo que desempeña.
 
 2. Desarrollo del contrato
    El equipo crea los compromisos y metodología que regirán las reuniones del equipo
    Los acuerdos quedan en este [Link](https://github.com/jcastanorios/MobileSoftEngineering/wiki/Contrato-(Acuerdos)) 
 3. Revisión alcance Inception
+    
 4. Definición de Contratos
 5. Revisión de Product Back Log
 
