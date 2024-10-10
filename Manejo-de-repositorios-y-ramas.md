@@ -2,10 +2,7 @@
 **Repositorios**
 |Nombre | Ubicación (url/directorio) | Propósito|
 |-- | -- | --|
-
-|[MobileSoftEngineering] | | Gestionar los cambios y avances del código del proyecto del curso, con las tareas relacionadas con el backend.
-Repositorio local de desarrollo ||Gestionar los cambios y avances del código que se hagan localmente|
-
+|MobileSoftEngineering| https://github.com/jcastanorios/MobileSoftEngineering | Gestionar los cambios y avances del código del proyecto del curso, con las tareas relacionadas.
 
 **Ramas**
 |Nombre rama | Propósito|
