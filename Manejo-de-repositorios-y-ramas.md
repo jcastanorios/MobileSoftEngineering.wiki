@@ -2,8 +2,8 @@
 **Repositorios**
 |Nombre | Ubicación (url/directorio) | Propósito|
 |-- | -- | --|
-|MISW4201-202414-FrontEnd-Grupo18 | https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202414-Frontend-Grupo18 | Gestionar los cambios y avances del código del proyecto del curso, con las tareas relacionadas al front.
-|MISW4201-202414-Backend-Grupo18 | https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202414-Backend-Grupo18/wiki| Gestionar los cambios y avances del código del proyecto del curso, con las tareas relacionadas con el backend.
+|[MobileSoftEngineering] | https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202414-Frontend-Grupo18 | Gestionar los cambios y avances del código del proyecto del curso, con las tareas relacionadas al front.
+|[MobileSoftEngineering] | https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202414-Backend-Grupo18/wiki| Gestionar los cambios y avances del código del proyecto del curso, con las tareas relacionadas con el backend.
 Repositorio local de desarrollo |https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202414-Backend-Grupo18|Gestionar los cambios y avances del código que se hagan localmente|
 
 
