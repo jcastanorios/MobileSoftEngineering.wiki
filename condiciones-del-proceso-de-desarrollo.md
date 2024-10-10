@@ -8,5 +8,3 @@
 | **(vi)** Documentos de diseño/arquitectura.                                                                                                                                     |
 | **Wiki del Repositorio**: El equipo debe usar la wiki del repositorio para manejar todos los documentos organizados por sprint.                                                  |
 
-
-<img width="722" alt="image" src="https://github.com/user-attachments/assets/30af6f74-c711-4108-9177-12e9c9a98902">
