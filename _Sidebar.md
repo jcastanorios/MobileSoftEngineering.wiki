@@ -15,6 +15,7 @@
 
 
 #### Inception
+* [BL - Jira](https://uniandes-team-equipo18.atlassian.net/jira/software/projects/IDSPAMG/boards/2/backlog)
 * [Sprint backlog](Backlog-Inception)
 * [Estimación y planeación](https://uniandes-my.sharepoint.com/:x:/g/personal/j_castanor_uniandes_edu_co/Ec2jkcKuashMmJZFo_FDC2QBECpopZOjARPPE0bqoIwzZQ?e=wGK2ZW)
 * [Reuniones de seguimiento](Reuniones-de-Seguimiento-‐-Sprint)
