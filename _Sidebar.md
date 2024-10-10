@@ -1,6 +1,9 @@
 #### Aspectos generales - condiciones del proceso de desarrollo
 * [Aspectos generales - Entregas por iteración](condiciones-del-proceso-de-desarrollo)
 
+#### Flujo de trabajo
+* [Manejo de repositorios y ramas](Manejo-de-repositorios-y-ramas)
+
 #### Equipo de trabajo
 * [Acuerdos de equipo](Acuerdos)
 * [Roles de equipo](Roles-de-Equipo)
@@ -9,10 +12,6 @@
 * [Enunciado del proyecto](Enunciado-del-proyecto)
 * [User Story Map](Map-Story)
 
-#### Flujo de trabajo
-* [Manejo de repositorios y ramas](Manejo-de-repositorios-y-ramas)
-
- 
 
 #### Inception
 * [Sprint backlog](backlog)
