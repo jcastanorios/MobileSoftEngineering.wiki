@@ -6,7 +6,7 @@
 * [Manejo de repositorios y ramas](Manejo-de-repositorios-y-ramas)
 
 #### Equipo de trabajo
-* [Acuerdos de equipo](Contrato-(Acuerdos))
+* [Contrato-(Acuerdos)](Contrato-(Acuerdos))
 * [Roles de equipo](Roles-de-Equipo)
 
 #### Visión del proyecto
