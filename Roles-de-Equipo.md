@@ -1,0 +1,6 @@
+|Rol | Nombre representante | Funciones|Canal de comunicación|
+|-- | -- | --|--|
+|Scrum Master| María Camila Martínez| El Scrum Master facilita el proceso Scrum y se encarga de eliminar cualquier obstáculo que pueda bloquear al equipo. Facilita las reuniones diarias, revisiones de sprint y retrospectivas. Además, promueve la mejora continua y la auto-organización dentro del equipo.| Whatsapp |
+|Representante del dueño de producto|Orlando Giovanny Solarte Delgado|Se comunica con el Product Owner para definir y gestionar el backlog del producto, comunicando claramente la visión del producto al equipo. Trabaja en estrecha colaboración con el equipo de desarrollo para asegurar que los objetivos del producto se cumplan. |Slack/ Whatsapp |
+|Desarrollador|Santiago Alvarez| Construir el producto de acuerdo con el backlog. Participar en la planificación y estimación de sprint, colaborar en el diseño y pruebas del producto, y asistir a reuniones diarias, revisiones de sprint y retrospectivas.|Whatsapp|
+|Desarrollador junior|Juan Gonzalo Castaño Rios| Desarrollar el producto conforme al backlog establecido. Involucrarse en la planificación y estimación de sprints, colaborar en el diseño y pruebas del producto, y participar activamente en reuniones diarias, revisiones de sprint y retrospectivas. |Whatsapp - Slack|
