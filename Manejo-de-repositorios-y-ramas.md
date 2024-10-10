@@ -23,3 +23,5 @@
 |El commit cumple con un mensaje claro que indica a quien no conoce, el cambio que se ha realizado | Integrante grupo| Al realizar un commit sobre el feature que este trabajando | feature del requerimiento.|
 |Antes de cerrar cualquier desarrollo desde un feature hacia develop se debe generar un Pull request con al menos 1 aprobador| Integrante grupo| Al merge desde el feature hacia develop | feature del requerimiento.|
 
+ El proceso de integración debe hacerse siguiendo la modalidad “squash and merge”.
+
