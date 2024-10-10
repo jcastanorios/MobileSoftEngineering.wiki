@@ -25,6 +25,7 @@ Orlando Giovanny Solarte Delgado | o.solarte@uniandes.edu.co
 2. Creación del contrato
 3. Revisión alcance Inception
 5. Revisión de Product Back Log
+6. Varios
 
 ## Desarrollo de la reunión
 ### 1. Presentación Equipo: 
