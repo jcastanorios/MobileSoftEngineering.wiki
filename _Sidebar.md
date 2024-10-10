@@ -12,7 +12,7 @@ Sprint 2
 Sprint 3
 
 #### Inception
-* [Sprint backlog]()
+* [Sprint backlog](backlog)
 * [Estimación y planeación](https://uniandes-my.sharepoint.com/:x:/g/personal/j_castanor_uniandes_edu_co/Ec2jkcKuashMmJZFo_FDC2QBECpopZOjARPPE0bqoIwzZQ?e=wGK2ZW)
 
 
