@@ -4,7 +4,7 @@
 - **Nombre del proyecto o tema**:  Mobile Soft - Vinilos
 - **Fecha**: 9 de octubre 2024
 - **Hora**: 9pm a 10:10pm
-- **Lugar**: [Huddle]
+- **Lugar**: [Virtual-Huddle]
 - **Tipo de reunión**: [Ordinaria]
 
 ---
