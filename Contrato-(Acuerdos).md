@@ -12,7 +12,7 @@
 
 | Metodología de Trabajo                   | Descripción                                                                                      |
 |------------------------------------------|--------------------------------------------------------------------------------------------------|
-| **Reunión de Planeación**                | Se establece una reunión a las 9pm (hora Colombia) para planificar el trabajo de la semana.     |
+| **Reunión de Planeación**                | Se establece una reunión los lunes a las 9pm (hora Colombia) para planificar el trabajo de la semana.     |
 | **Reunión de Seguimiento**               | Se establece una reunión de seguimiento para comunicación y apoyo mutuo cada jueves a las 7pm.  |
 | **Flujo de Trabajo Git Flow**            | Se seguirá el flujo de trabajo Git Flow, solicitando Pull Request para integrar el trabajo a las ramas. |
 
