@@ -51,7 +51,7 @@ Orlando Giovanny Solarte Delgado | o.solarte@uniandes.edu.co
 
 
      
-## Próxima reunión
+## 5. Próxima reunión
 Se programa reunión para el jueves 17 de octubre a las 7pm de manera virtual. Los objetivos son:
 * Revisar las tareas de las HUS y estimarlas.
 * Con los Mockpus de las HUS terminar el prototipo navegable.
