@@ -1,6 +1,6 @@
 
 
-## Encabezado
+## Datos Generales
 - **Nombre del proyecto o tema**:  Mobile Soft - Vinilos
 - **Fecha**: 15 de octubre 2024
 - **Hora**: 9pm a 10:10pm
