@@ -32,10 +32,10 @@ Orlando Giovanny Solarte Delgado | o.solarte@uniandes.edu.co
    Se revisan los avances del Sprint Inception y los entregables. En cuanto a los entregables se identifica que está pendiente: Puntuación de las Hus, Detallar algunas Hus y definir las tareas.
 
 ### 2. Revisión del diseño base para el prototipo
-
+ ![image](https://github.com/user-attachments/assets/93358253-4200-4444-b8db-743bdae005cc) 
 * Se revisa el diseño base para el prototipo. El equipo hace algunas sugerencias de navegabilidad y se aprueba la propuesta de diseño.
 * Se hacen comentarios sobre el flujo de navegación y que los botones de crear álbum debe estar en la lista.
- ![image](https://github.com/user-attachments/assets/93358253-4200-4444-b8db-743bdae005cc)    
+   
 
 ### 3. Revisión del tablero del proyecto.
    ![image](https://github.com/user-attachments/assets/e9f8888c-3d98-4220-a64b-7555e6999542)
