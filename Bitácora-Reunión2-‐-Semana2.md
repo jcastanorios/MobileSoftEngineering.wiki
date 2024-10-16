@@ -56,3 +56,4 @@ Se programa reunión para el jueves 17 de octubre a las 7pm de manera virtual. L
 * Revisar las tareas de las HUS y estimarlas.
 * Con los Mockpus de las HUS terminar el prototipo navegable.
 * Organizar el Tablero asignando las tareas/HUS a los milestones y a los miembros del equipo.
+* Definir el alcance de los Sprint 1, 2 y 3
