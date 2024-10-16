@@ -40,7 +40,7 @@ Orlando Giovanny Solarte Delgado | o.solarte@uniandes.edu.co
 ### 3. Revisión del tablero del proyecto.
    ![image](https://github.com/user-attachments/assets/e9f8888c-3d98-4220-a64b-7555e6999542)
   *  Se configuran los permisos de edición a todos los miembros del equipo. 
-  *  Se define el estándar de nomenclatura de las tares: CODIGOHU:T#tarea:Resumen Tarea. Ejemplo: https://github.com/jcastanorios/MobileSoftEngineering/issues/3
+  *  Se define el estándar de nomenclatura de las tares: CODIGOHU:T#tarea:Resumen Tarea. Ejemplo: HU05-T1-Contextualizar acerca de la historia #3
   * Cada tarea se colocará como un ítem de chequeo dentro de HU y luego se convertirá en ISSUE
     
 ### 4. Compromisos.
