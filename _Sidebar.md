@@ -19,6 +19,7 @@
 * [Estimación y planeación](https://uniandes-my.sharepoint.com/:x:/g/personal/j_castanor_uniandes_edu_co/Ec2jkcKuashMmJZFo_FDC2QBECpopZOjARPPE0bqoIwzZQ?e=wGK2ZW)
 * Reuniones de seguimiento
   - [Bitácora-Reunión1-‐-Semana1](Bitácora-Reunión1-‐-Semana1)
+  - [Bitácora-Reunión2-‐-Semana1](Bitácora-Reunión2-‐-Semana2)
 
 #### Sprint 1 
 * [Sprint backlog](Backlog-Inception)
