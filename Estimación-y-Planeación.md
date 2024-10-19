@@ -1,4 +1,4 @@
-## Sprint 1
+## Sprint 1 Backlog
 
 | Identificador   | Nombre                                         | Resumen                                                                                                | Puntos de Historia |
 |-----------------|------------------------------------------------|--------------------------------------------------------------------------------------------------------|--------------------|
@@ -6,7 +6,7 @@
 | HU02            | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él          | 8                  |
 
 
-## Sprint 2
+## Sprint 2 Backlog
 
 | Identificador   | Nombre                                           | Resumen                                                                                                      | Puntos de Historia |
 |-----------------|--------------------------------------------------|---------------------------------------------------------------------------------------------------------------|--------------------|
@@ -15,7 +15,7 @@
 | HU05            | Consultar listado de coleccionistas              | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese  | 5                  |
 
 
-## Sprint 3
+## Sprint 3 Backlog
 | Identificador   | Nombre                                              | Resumen                                                                                            | Puntos de Historia |
 |-----------------|-----------------------------------------------------|----------------------------------------------------------------------------------------------------|--------------------|
 | HU06            | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | 5                  |
