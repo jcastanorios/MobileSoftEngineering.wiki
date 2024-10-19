@@ -31,6 +31,6 @@ Posteriormente se realizó la estimación de la Historia usando la técnica de P
 ![image](https://github.com/user-attachments/assets/30e8d7eb-ae66-45fc-9178-fe84066376cd)
 
 ## Resultados:
-Las historias quedaron estimadas y se realizó la organización de los diferentes sprint. La planeación se puede encontrar en:
+Las historias quedaron estimadas y se realizó la organización de los diferentes sprint. La planeación se puede encontrar en:[Estimación y planeación](Estimación-y-Planeación)
 
 
