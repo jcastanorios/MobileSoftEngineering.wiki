@@ -2,7 +2,7 @@
 
 ## Datos Generales
 - **Nombre del proyecto o tema**:  Mobile Soft - Vinilos
-- **Fecha**: 18 de octubre 2024
+- **Fecha**: 17 de octubre 2024
 - **Hora**: 7pm a 8:30pm
 - **Lugar**: [Virtual-Huddle]
 - **Tipo de reunión**: [Ordinaria]
