@@ -19,7 +19,7 @@
 * [Estimación y planeación](Estimación-y-Planeación)
 * Reuniones de seguimiento
   - [Bitácora-Reunión1-‐-Semana1](Bitácora-Reunión1-‐-Semana1)
-  - [Bitácora-Reunión2-‐-Semana1](Bitácora-Reunión2-‐-Semana2)
+  - [Bitácora-Reunión2-‐-Semana2](Bitácora-Reunión2-‐-Semana2)
 
 #### Sprint 1 
 * [Sprint backlog](Sprint-1-Backlog)
