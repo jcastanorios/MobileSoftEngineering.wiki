@@ -20,6 +20,7 @@
 * Reuniones de seguimiento
   - [Bitácora-Reunión1-‐-Semana1](Bitácora-Reunión1-‐-Semana1)
   - [Bitácora-Reunión2-‐-Semana2](Bitácora-Reunión2-‐-Semana2)
+  - [Bitácora-Reunión-de-Estimación](Bitácora-Reunión-de-Estimación)
 
 #### Sprint 1 
 * [Sprint backlog](Sprint-1-Backlog)
