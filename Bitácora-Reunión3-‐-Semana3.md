@@ -25,7 +25,7 @@ Orlando Giovanny Solarte Delgado | o.solarte@uniandes.edu.co
 
 ## Desarrollo de la reunión
 ### 1. Revisión de los avances del Sprint 1 y entregables. 
-   Se revisan los avances del Sprint 1 y los entregables. Se identifican tres hitos principales para realizar en el Diseño de Arquitectura, Implementación, Pruebas
+   Se revisan el entregable del sprint 1. Se identifican tres hitos principales para realizar en el Diseño de Arquitectura, Implementación, Pruebas
 
 ### 2. Plan de Trabajo.
 ![image](https://github.com/user-attachments/assets/ffcc002c-0822-4b72-bfb8-09426620ebb2)
