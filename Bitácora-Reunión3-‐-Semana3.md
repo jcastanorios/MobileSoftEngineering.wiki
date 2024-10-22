@@ -50,4 +50,4 @@ Fase de pruebas E2E
 ## 5. Próxima reunión
 Se programa reunión para el jueves 24 de octubre a las 7pm de manera virtual. Los objetivos son:
 * Retrospectiva.
-* Realizar avances en el diseño.
+* Realizar avances en el diseño arquitectónico.
