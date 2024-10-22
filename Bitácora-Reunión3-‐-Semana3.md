@@ -28,7 +28,7 @@ Orlando Giovanny Solarte Delgado | o.solarte@uniandes.edu.co
    Se revisan el entregable del sprint 1. Se identifican tres hitos principales para realizar en el Diseño de Arquitectura, Implementación, Pruebas
 
 ### 2. Plan de Trabajo.
-![image](https://github.com/user-attachments/assets/ffcc002c-0822-4b72-bfb8-09426620ebb2)
+![image](https://github.com/user-attachments/assets/7db6ee3f-7a6c-4067-b0b7-8f4cbd40ae69)
 
 Se establecen las siguientes tareas e hitos.
 #### 2.1 Autoevaluación.
