@@ -38,7 +38,7 @@ Cada miembro del equipo realizará la autoevaluación entre el lunes 21 de octub
 Se programa para realizar el jueves 24 de octubre de 2024
 
 #### 2.3 Diseño y Arquitectura.
-Se programa realizar avances en la actividad de diseño de arquitectura el 24 de octubre de 2024
+Se programa realizar avances en la actividad de diseño de arquitectura el 24 de octubre de 2024. Con la arquitectura se actualizarán las tareas de las pruebas.
 
 #### 2.4 Implementación.
 Fase de construcción
