@@ -1,10 +1,12 @@
 ## Estrella de mar:
-![image](https://github.com/user-attachments/assets/bc12584c-45d4-4f6f-98f4-6d06d10cb4f0)
+![image](https://github.com/user-attachments/assets/a29cebc4-24b9-46a3-a124-93936a9090f5)
 
 
 ## Compromisos 
-![image](https://github.com/user-attachments/assets/2f6b9675-d22a-4af7-ac1e-2ed307c055c9)
+![image](https://github.com/user-attachments/assets/6624eaab-c627-4e39-af98-c53378f89d82)
+
 
 
 ## Acciones
-![image](https://github.com/user-attachments/assets/1520b701-3cd2-4ef4-a654-cc6b70bc647f)
+![image](https://github.com/user-attachments/assets/cb5833da-5ac7-4a1b-a5a8-069132029afb)
+
