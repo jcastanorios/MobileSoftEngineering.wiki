@@ -31,6 +31,8 @@
   - [Bitácora-Reunión3-‐-Semana3](Bitácora-Reunión3-‐-Semana3)
 * [Estimación y planeación](https://uniandes-my.sharepoint.com/:x:/g/personal/j_castanor_uniandes_edu_co/Ec2jkcKuashMmJZFo_FDC2QBECpopZOjARPPE0bqoIwzZQ?e=wGK2ZW)
 * [Reuniones de seguimiento](Reuniones-de-Seguimiento-‐-Sprint)
+* [Diseño de arquitectura](Diseño-de-arquitectura)
+* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_alvarez112_uniandes_edu_co/EfYJQFTB3CJGq3DU0ImXdvwB8EYw7qHV6UWlU0qjx5urXg?e=Xflhcq)
 #### Sprint 2
 * [Sprint backlog](Sprint-2-Backlog)
 * [Estimación y planeación](https://uniandes-my.sharepoint.com/:x:/g/personal/j_castanor_uniandes_edu_co/Ec2jkcKuashMmJZFo_FDC2QBECpopZOjARPPE0bqoIwzZQ?e=wGK2ZW)
