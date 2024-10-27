@@ -22,9 +22,9 @@
   - [Bitácora-Reunión1-‐-Semana1](Bitácora-Reunión1-‐-Semana1)
   - [Bitácora-Reunión2-‐-Semana2](Bitácora-Reunión2-‐-Semana2)
   - [Bitácora-Reunión-de-Estimación](Bitácora-Reunión-de-Estimación)
-* [Retrospectiva Inception](Retrospectiva-Inception)
 
 #### Sprint 1 
+* [Retrospectiva Inception](Retrospectiva-Inception)
 * [Sprint backlog](Sprint-1-Backlog)
 * Reuniones de seguimiento
   - [Bitácora-Reunión3-‐-Semana3](Bitácora-Reunión3-‐-Semana3)
