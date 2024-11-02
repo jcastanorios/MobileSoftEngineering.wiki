@@ -34,9 +34,7 @@
 * [Reuniones de seguimiento](Reuniones-de-Seguimiento-‐-Sprint)
 * [DISEÑO DE ARQUITECTURA](Diseño-de-arquitectura)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_alvarez112_uniandes_edu_co/EfYJQFTB3CJGq3DU0ImXdvwB8EYw7qHV6UWlU0qjx5urXg?e=Xflhcq)
-  * [Resultados Estrategia de Pruebas]
-      * [Video de Prueba Automatizada HU01 Listar Album]
-      * [Video de Prueba Automatizada HU02 Detalle de Album]
+  * [Resultados Estrategia de Pruebas](Resultados-Estrategia-de-Pruebas)
  
 
 #### Sprint 2
