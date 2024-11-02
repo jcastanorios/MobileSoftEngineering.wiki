@@ -40,10 +40,10 @@ Se actualiza la estrategia de pruebas y se realizan comentarios sobre el plan de
 3.1.Hacer los ajustes de la arquitectura a nivel de documento. Incluir el patrón adaptador de servicio
 
 3.2.Teniendo en cuenta los avances y el balance de carga de las actividades pendientes el equipo propone cambiar las HU:
-       Desarrollo Listar Álbum: Juan y Orlando
-       Desarrollo Detalle Álbum: Camila y Santiago.
-       Pruebas Detalle Álbum: Juan y Orlando
-       Pruebas Listar Álbum: Camila y Santiago.
+* Desarrollo Listar Álbum: Juan y Orlando
+* Desarrollo Detalle Álbum: Camila y Santiago.
+* Pruebas Detalle Álbum: Juan y Orlando
+* Pruebas Listar Álbum: Camila y Santiago.
 
 3.3.Se propone revisar si es necesario hacer ajustes a los avances para que estén alineados con la implementación del Patrón MVVM, Repositorio y Adaptador de Servicio: Si son necesarios los ajustes se propone tenerlos listos para martes 29  y sirva como base del proyecto. Juan y Orlando.
 Se propone tener listas las Historias para la reunión del jueves 31 de octubre
