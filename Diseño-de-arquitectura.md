@@ -12,5 +12,11 @@ En el diagrama podemos observar los siguientes elementos arquitectónicos:
 
 
 
-## Modelo de datos:
-<img width="453" alt="image" src="https://github.com/user-attachments/assets/59a02d7f-4b19-4511-8c58-7d8b4992d8c2">
+## Diagrama de paquetes:
+![image](https://github.com/user-attachments/assets/0a018e9f-bb49-4cf4-9af1-d5c7282e269e)
+![image](https://github.com/user-attachments/assets/d36f78e5-454c-4b0f-9247-31f372264beb)
+
+
+
+## Modelo de dominio:
+![image](https://github.com/user-attachments/assets/3eb309fe-786e-46f7-b743-8b73dca0cbd3)
