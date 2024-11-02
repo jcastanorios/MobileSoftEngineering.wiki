@@ -3,7 +3,7 @@
 
 ## Diagrama de arquitectura: Modelo Vista VistaModelo-Repositorio-Adaptador de Servicio
 En el diagrama podemos observar los siguientes elementos arquitectónicos:
-* Modelo Vista VistoModelo: Del tipo de estilo por capas se utiliza un estilo Modelo Vista VistaModelo. 
+* Modelo Vista VistaModelo: Del tipo de estilo por capas se utiliza un estilo Modelo Vista VistaModelo. 
   El modelo se comunica con la Vista y la Vista con el Modelo, logrando independencia entre las capa
 * Repositorio: Se utiliza un repositorio que implementa un patrón de diseño fachada, para ofrecer servicios sin que las demás capas tengan el detalle de como se implementan.
 * Adaptador de Servicio: Se utiliza un adaptador de servicio con la comunicación con el backend. Este adaptador implementa un patrón de diseño Singletón para que solo haya una entidad de comunicación por cada modelo.
