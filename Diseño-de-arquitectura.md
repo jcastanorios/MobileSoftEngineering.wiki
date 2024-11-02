@@ -2,7 +2,8 @@
 ![image](https://github.com/user-attachments/assets/6b5eea84-5296-45c5-a765-89a39bbbf1af)
 
 # Diagrama de arquitectura: Modelo Vista VistaModelo
-<img width="416" alt="image" src="https://github.com/user-attachments/assets/32a688c0-99cf-4ddc-a9ab-9ab15ff69c3b">
+![image](https://github.com/user-attachments/assets/2ab7dc42-bb5a-409e-bdcc-f521b98f908e)
+![image](https://github.com/user-attachments/assets/fe825c41-0beb-4653-a308-3256ad0068e5)
 
 
 
