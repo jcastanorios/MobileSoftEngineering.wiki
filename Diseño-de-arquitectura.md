@@ -3,7 +3,7 @@
 
 
 # Diagrama de contexto: 
-<img width="363" alt="image" src="https://github.com/user-attachments/assets/a6a86083-d0d6-4bc1-ab43-5d456a3baf26">
+![image](https://github.com/user-attachments/assets/1e7818fb-c8f7-4693-941c-a5a3f1e3adbd)
 
 
 # Modelo de datos:
