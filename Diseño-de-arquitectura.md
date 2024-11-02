@@ -1,5 +1,5 @@
 # Diagrama de contexto: 
-![image](https://github.com/user-attachments/assets/caefcbb2-a1d6-4a4e-b5db-a572fbc6ea5e)
+![image](https://github.com/user-attachments/assets/6b5eea84-5296-45c5-a765-89a39bbbf1af)
 
 # Diagrama de arquitectura: Modelo Vista VistaModelo
 <img width="416" alt="image" src="https://github.com/user-attachments/assets/32a688c0-99cf-4ddc-a9ab-9ab15ff69c3b">
