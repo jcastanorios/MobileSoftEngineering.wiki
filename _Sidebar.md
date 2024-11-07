@@ -41,7 +41,8 @@
 #### Sprint 2
 * [Sprint backlog](Sprint-2-Backlog)
 * [Estimación y planeación](https://uniandes-my.sharepoint.com/:x:/g/personal/j_castanor_uniandes_edu_co/Ec2jkcKuashMmJZFo_FDC2QBECpopZOjARPPE0bqoIwzZQ?e=wGK2ZW)
-* [Reuniones de seguimiento](Reuniones-de-Seguimiento-‐-Sprint)
+* Reuniones de seguimiento
+  - [Bitácora-Reunión5-‐-Semana5](Bitácora-Reunión5-‐-Semana5)
 #### Sprint 3
 * [Sprint backlog](Sprint-3-Backlog)
 * [Estimación y planeación](https://uniandes-my.sharepoint.com/:x:/g/personal/j_castanor_uniandes_edu_co/Ec2jkcKuashMmJZFo_FDC2QBECpopZOjARPPE0bqoIwzZQ?e=wGK2ZW)
