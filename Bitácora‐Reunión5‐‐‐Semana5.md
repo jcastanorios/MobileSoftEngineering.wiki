@@ -54,10 +54,10 @@ Semana 2: Orientado a realizar perfilamiento a la aplicación y aplicar táctica
 * Pruebas E2E HU05 Consultar Listado de Coleccionistas: Juan
 * Pruebas E2E HU03 Consultar Listado de Artistas:  Camila 
 * Pruebas E2E HU04 Consultar Información detallada de un artista: Santiago
-* Grafico de Velocidad Sprint 1: Orlando
+* Grafico de Velocidad Iteración 1: Orlando
 * Evaluación y Autoevaluación: Todos
 
 
 ## 5. Próxima reunión
 Se programa reunión para el jueves 7 de noviembre a las 8pm de manera virtual. Los objetivos son:
-* Realizar Reunión Retrospectiva: Todos
+* Realizar Reunión Retrospectiva Iteración 1: Todos
