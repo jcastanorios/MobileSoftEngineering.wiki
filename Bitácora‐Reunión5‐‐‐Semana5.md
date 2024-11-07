@@ -38,8 +38,11 @@ Se propone manejar como issues en el tablero del proyecto.
 
 ### 2. Definición de plan de trabajo
 El equipo revisa el plan de trabajo y se organiza en dos semanas del Sprint:
+
 Semana 1: Orientado a terminar las 3 historias de usuario con pruebas de E2E y a definir la estrategia de pruebas que incluya entre otras cosas perfilamiento
+
 Semana 2: Orientado a realizar perfilamiento a la aplicación y aplicar tácticas para manejo de rendimiento: Micro optmizaciones, manejo de memoria y cache
+
 ![image](https://github.com/user-attachments/assets/dbe99a93-2402-4cd0-9f8e-6faf67a45afc)
 
 
