@@ -47,7 +47,7 @@ Semana 2: Orientado a realizar perfilamiento a la aplicación y aplicar táctica
 ## 3. Compromisos
 3.1.Hacer Actualización de Documento de estrategia de pruebas: Santiago
 
-3.2.Teniendo en cuenta los avances y el balance de carga de las actividades se asignan las HUS para desarrollo:
+3.2.Teniendo en cuenta los avances y el balance de carga de las actividades se asignan las actividades de la Iteración 2 Semana 1:
 * HU05 Consultar Listado de Coleccionistas: Camila
 * HU03 Consultar Listado de Artistas:  Orlando 
 * HU04 Consultar Información detallada de un artista: Juan
