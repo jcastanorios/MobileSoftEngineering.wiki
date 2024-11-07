@@ -26,32 +26,38 @@ Orlando Giovanny Solarte Delgado | o.solarte@uniandes.edu.co
 
 
 ## Desarrollo de la reunión
-### 1. Revisión de los patrones de arquitectura y los ajustes en el código.
-Se socializan los avances de la aplicación en Android Studio  y el código base según la estructura del patón MVVM y se discuten elementos de arquitectura
-![image](https://github.com/user-attachments/assets/48ab8f3b-426e-499e-907e-1fdbcb4444c1)
-![image](https://github.com/user-attachments/assets/0957e57f-850f-4a0b-8251-eba4391e942e)
+### 1. Revisión de requisitos iteración 2.
+El equipo revisa requisitos y dudas sobre el alcance de la iteración 2. Algunos de los comentarios son:
+* La estrategia de pruebas debe abarcar todas las Historias? 
+Se concluye que se deben realizar tres pruebas de Extremo a extremo para las nuevas Historias a desarrollar y la estrategia de pruebas debe incluir perfilamiento de la aplicación
+* Se debe incluir caching? 
+Se concluye que es una buena practica para manejar escenarios offline y rendimiento
+* Cómo se debe documentar las mejoras de Micro optmizaciones?
+Se propone manejar como issues en el tablero del proyecto.
 
-### 2. Revisión de la estrategia de pruebas y actualización
-Se actualiza la estrategia de pruebas y se realizan comentarios sobre el plan de trabajo
-![image](https://github.com/user-attachments/assets/f105c647-c736-4f26-9506-d717c8c801f2)
-![image](https://github.com/user-attachments/assets/a64c1101-97f6-4760-b831-92f80b7b2c96)
+
+### 2. Definición de plan de trabajo
+El equipo revisa el plan de trabajo y se organiza en dos semanas del Sprint:
+Semana 1: Orientado a terminar las 3 historias de usuario con pruebas de E2E y a definir la estrategia de pruebas que incluya entre otras cosas perfilamiento
+Semana 2: Orientado a realizar perfilamiento a la aplicación y aplicar tácticas para manejo de rendimiento: Micro optmizaciones, manejo de memoria y cache
+![image](https://github.com/user-attachments/assets/dbe99a93-2402-4cd0-9f8e-6faf67a45afc)
+
+
 
 ## 3. Compromisos
-3.1.Hacer los ajustes de la arquitectura a nivel de documento. Incluir el patrón adaptador de servicio
+3.1.Hacer Actualización de Documento de estrategia de pruebas: Santiago
 
-3.2.Teniendo en cuenta los avances y el balance de carga de las actividades pendientes el equipo propone cambiar las HU:
-* Desarrollo Listar Álbum: Juan y Orlando
-* Desarrollo Detalle Álbum: Camila y Santiago.
-* Pruebas Detalle Álbum: Juan y Orlando
-* Pruebas Listar Álbum: Camila y Santiago.
+3.2.Teniendo en cuenta los avances y el balance de carga de las actividades se asignan las HUS para desarrollo:
+* HU05 Consultar Listado de Coleccionistas: Camila
+* HU03 Consultar Listado de Artistas:  Orlando 
+* HU04 Consultar Información detallada de un artista: Juan
+* Pruebas E2E HU05 Consultar Listado de Coleccionistas: Juan
+* Pruebas E2E HU03 Consultar Listado de Artistas:  Camila 
+* Pruebas E2E HU04 Consultar Información detallada de un artista: Santiago
+* Grafico de Velocidad Sprint 1: Orlando
+* Evaluación y Autoevaluación: Todos
 
-3.3.Se propone revisar si es necesario hacer ajustes a los avances para que estén alineados con la implementación del Patrón MVVM, Repositorio y Adaptador de Servicio: Si son necesarios los ajustes se propone tenerlos listos para martes 29  y sirva como base del proyecto. Juan y Orlando.
-Se propone tener listas las Historias para la reunión del jueves 31 de octubre
-
-3.4.A partir del jueves 31 de octubre se harán las pruebas.
 
 ## 5. Próxima reunión
-Se programa reunión para el jueves 31 de octubre a las 7pm de manera virtual. Los objetivos son:
-* Revisión de Arquitectura.
-* Integración de Historias de Usuario
-* Plan de trabajo para las pruebas.
+Se programa reunión para el jueves 7 de noviembre a las 8pm de manera virtual. Los objetivos son:
+* Realizar Reunión Retrospectiva: Todos
