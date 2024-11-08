@@ -36,10 +36,11 @@
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_alvarez112_uniandes_edu_co/EfYJQFTB3CJGq3DU0ImXdvwB8EYw7qHV6UWlU0qjx5urXg?e=Xflhcq)
   * [Resultados Estrategia de Pruebas](Resultados-Estrategia-de-Pruebas)
 * [Apk Sprint1](https://drive.google.com/file/d/1AeIdAReF9nUgXt6O6SWyGLFwhJqvhsqY/view?usp=sharing)
- 
+ * [Retrospectiva Iteración 1](Retrospectiva-Iteración-1)
 
 #### Sprint 2
 * [Sprint backlog](Sprint-2-Backlog)
+
 * [Estimación y planeación](https://uniandes-my.sharepoint.com/:x:/g/personal/j_castanor_uniandes_edu_co/Ec2jkcKuashMmJZFo_FDC2QBECpopZOjARPPE0bqoIwzZQ?e=wGK2ZW)
 * Reuniones de seguimiento
   - [Bitácora-Reunión5-‐-Semana5](Bitácora‐Reunión5‐‐‐Semana5)
