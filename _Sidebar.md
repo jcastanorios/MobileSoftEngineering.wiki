@@ -41,7 +41,6 @@
 #### Sprint 2
 * [Retrospectiva Iteración 1](Retrospectiva-Iteración-1)
 * [Burndown-Chart-Iteración-1-‐-Velocidad-de-Sprint](Burndown-Chart-Iteración-1-‐-Velocidad-de-Sprint)
-
 * [Sprint backlog](Sprint-2-Backlog)
 * [Estimación y planeación](https://uniandes-my.sharepoint.com/:x:/g/personal/j_castanor_uniandes_edu_co/Ec2jkcKuashMmJZFo_FDC2QBECpopZOjARPPE0bqoIwzZQ?e=wGK2ZW)
 * Reuniones de seguimiento
