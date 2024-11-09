@@ -3,9 +3,7 @@
 
 
 ## Análisis.
-Para el Sprint 1 se consideraron 
-
-2 Historias de Usuario:
+Para la iteración 1 se consideraron 2 Historias de Usuario:
 [HU01](https://github.com/jcastanorios/MobileSoftEngineering/wiki/HU01) - Consultar Catalogo de Álbum : 8 puntos
 [HU02](https://github.com/jcastanorios/MobileSoftEngineering/wiki/HU02) - Consultar Información detallada de Álbum : 8 puntos
 
