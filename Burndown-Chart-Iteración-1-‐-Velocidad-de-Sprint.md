@@ -18,7 +18,7 @@ Incidencia 3 - Pruebas E2E Consultar Catalogo de Álbum
 Incidencia 4 - Pruebas E2E Consultar Información detallada de Álbum 
 
 
-Durante el desarrollo se abordó la incidencia 1 - Consultar Catalogo de Álbum, y se definió la estructura del proyecto, a la par que se estudiaban los temas de la semana y arquitecturas. En el transcurso del desarrollo se identifico la necesidad de refactorizar para alinear los avances con la arquitectura MVVM, Repositorio y Adaptador de Servicio. Esto generó una Incidencia 2- Refactorizar código con patrón MMVVM. Las demás indecencias se desarrollaron normalmente que incluían las pruebas. Finalizando el domingo 3 de noviembre de 2024
+Durante el desarrollo se abordó la incidencia 1 - Consultar Catalogo de Álbum, y se definió la estructura del proyecto, a la par que se estudiaban los temas de la semana y arquitecturas. En el transcurso del desarrollo se identifico la necesidad de refactorizar para alinear los avances con la arquitectura MVVM, Repositorio y Adaptador de Servicio. Esto generó una Incidencia 5- Refactorizar código con patrón MMVVM. Las demás indecencias se desarrollaron normalmente que incluían las pruebas. Finalizando el domingo 3 de noviembre de 2024
 
 ## Conclusiones
 1. La velocidad del equipo del Sprint fue de 16 puntos de historia
