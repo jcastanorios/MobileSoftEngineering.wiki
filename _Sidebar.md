@@ -43,7 +43,7 @@
 * [Burndown-Chart-Iteración-1-‐-Velocidad-de-Sprint](Burndown-Chart-Iteración-1-‐-Velocidad-de-Sprint)
 * [Sprint backlog](Sprint-2-Backlog)
 * [Estimación y planeación](https://uniandes-my.sharepoint.com/:x:/g/personal/j_castanor_uniandes_edu_co/Ec2jkcKuashMmJZFo_FDC2QBECpopZOjARPPE0bqoIwzZQ?e=wGK2ZW)
-* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_alvarez112_uniandes_edu_co/EQmrwRpe9aFGkX5BcI_gE7UBgzqbpvcR08MLJmeWOrIgbw?e=p4pVB6)
+* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_alvarez112_uniandes_edu_co/EQmrwRpe9aFGkX5BcI_gE7UBgzqbpvcR08MLJmeWOrIgbw?e=ijbDoC)
 * Reuniones de seguimiento
   - [Bitácora-Reunión5-‐-Semana5](Bitácora‐Reunión5‐‐‐Semana5)
 #### Sprint 3
