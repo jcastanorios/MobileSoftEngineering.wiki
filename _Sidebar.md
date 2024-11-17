@@ -49,7 +49,9 @@
   * [Buenas prácticas uso de Caching de imágenes ](Bitácora-Reunión1-‐-Semana2)
   * Microoptmizaciones 
       * [Ajustes de lint de Android](https://github.com/jcastanorios/MobileSoftEngineering/wiki/Ajustes-de-Lint-de-Android-%E2%80%90-Sprint-2)
-      * [Ajustes del resultado del perfilamiento- Buenas prácticas memoria](Bitácora-Reunión1-‐-Semana2)
+      * Buenas prácticas memoria - Ajustes del resultado del perfilamiento 
+         * [[MOP-0003] Liberación de referencias de Objetos para Recolección GC]
+
 * Estrategia de pruebas
   * [Documento Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_alvarez112_uniandes_edu_co/EQmrwRpe9aFGkX5BcI_gE7UBgzqbpvcR08MLJmeWOrIgbw?e=ijbDoC)
   * Resultados Estrategia de Pruebas
