@@ -51,6 +51,7 @@
       * [Ajustes de lint de Android](https://github.com/jcastanorios/MobileSoftEngineering/wiki/Ajustes-de-Lint-de-Android-%E2%80%90-Sprint-2)
       * Buenas prácticas memoria - Ajustes del resultado del perfilamiento 
          * [[MOP-0003] Liberación de referencias de Objetos para Recolección GC](%5BMOP‐0003%5D-Referencias-de-Objetos-para-Recolección-GC-y-liberación-de-memoria)
+     * [[MOP‐002]Uso de la memoria‐Liberación de Referencias] (%5BMOP‐002%5DUso-de-la-memoria‐Liberación-de-Referencias) 
 * Estrategia de pruebas
   * [Documento Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_alvarez112_uniandes_edu_co/EQmrwRpe9aFGkX5BcI_gE7UBgzqbpvcR08MLJmeWOrIgbw?e=ijbDoC)
   * Resultados Estrategia de Pruebas
