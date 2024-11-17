@@ -42,7 +42,9 @@
 * [Retrospectiva Iteración 1](Retrospectiva-Iteración-1)
 * [Burndown-Chart-Iteración-1-‐-Velocidad-de-Sprint](Burndown-Chart-Iteración-1-‐-Velocidad-de-Sprint)
 * [Sprint backlog](Sprint-2-Backlog)
-* [Estimación y planeación](https://uniandes-my.sharepoint.com/:x:/g/personal/j_castanor_uniandes_edu_co/Ec2jkcKuashMmJZFo_FDC2QBECpopZOjARPPE0bqoIwzZQ?e=wGK2ZW)
+* Mejoras de Desempeño
+  - * [Almacenamiento Local room+dao] 
+
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_alvarez112_uniandes_edu_co/EQmrwRpe9aFGkX5BcI_gE7UBgzqbpvcR08MLJmeWOrIgbw?e=ijbDoC)
   * [Resultados Estrategia de Pruebas](Resultados-Estrategia-de-Pruebas-2)
 * Reuniones de seguimiento
