@@ -43,7 +43,7 @@
 * [Burndown-Chart-Iteración-1-‐-Velocidad-de-Sprint](Burndown-Chart-Iteración-1-‐-Velocidad-de-Sprint)
 * [Sprint backlog](Sprint-2-Backlog)
 * Mejoras de Desempeño
-  *[Almacenamiento Local room+dao](Almacenamiento Local room+dao)
+  * [Almacenamiento Local room - dao](Almacenamiento Local room -dao)
 
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_alvarez112_uniandes_edu_co/EQmrwRpe9aFGkX5BcI_gE7UBgzqbpvcR08MLJmeWOrIgbw?e=ijbDoC)
   * [Resultados Estrategia de Pruebas](Resultados-Estrategia-de-Pruebas-2)
