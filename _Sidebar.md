@@ -58,11 +58,6 @@
       * [Dispositivo Android 1](Dispositivo-Android-1)
       * [Dispositivo Android 2](Dispositivo-Android-2)
       * [Dispositivo Android 3](Dispositivo-Android-3) 
-
-     
-
-
-
 * Reuniones de seguimiento
   - [Bitácora-Reunión5-‐-Semana5](Bitácora-Reunión5-‐-Semana5)
   - [Bitácora-Reunión6-‐-Semana6](Bitácora‐Reunión4‐‐‐Semana6)
