@@ -24,6 +24,7 @@ Orlando Giovanny Solarte Delgado | o.solarte@uniandes.edu.co
 4. Próxima reunión.
 
 ---
+![image](https://github.com/user-attachments/assets/f3957d1f-ac01-490f-b971-ecde4a265cd0)
 
 ## Desarrollo de la reunión
 
@@ -36,6 +37,7 @@ El equipo revisa los avances en las tareas asignadas y discute los siguientes pu
 - **Refactorización de `AlbumFragment`**:
   - Cambiar el nombre a `CollectionFragment`.
   - Crear un nuevo adaptador derivado de `AlbumAdapter` para manejar cambios específicos.
+  - Cargar solo los dos primeros elementos y el botón ver más encollectión
 
 ### 2. Definición de acciones para optimización de desempeño
 Se establecen las siguientes prioridades para mejorar el rendimiento de la aplicación:
@@ -51,28 +53,35 @@ Se establecen las siguientes prioridades para mejorar el rendimiento de la aplic
 
 ### 3. Asignación de compromisos
 3.1 Actualización del diseño arquitectónico:
-   - **Orlando**: Documentar y actualizar las estrategias de cache y optimización en la Wiki.
+   - Documentar y actualizar las estrategias de cache y optimización en la Wiki del documento de arquitectura. Orlando
 
 3.2 Pruebas E2E:
    - **HU05 - Consultar Listado de Coleccionistas**: Juan.
    - **HU03 - Consultar Listado de Artistas**: Camila.
    - **HU04 - Consultar Información detallada de un artista**: Santiago.
-
 3.3 Microoptimizaciones:
-   - Etiquetar issues existentes y documentar en el repositorio: **Juan**.
-   - Realizar análisis de perfilamiento y ajustes de memoria: **Camila y Orlando**.
+   - Perfilamiento. Se ejecutarán en tres dispositivos Android(Juan, Santiago y Orlando) y se reportarán los bugs como issues.
+        - Definir la plantilla de los issues: **Juan**.````
+   - Realizar microoptimizaciones encontradas: Todos
+   - Implementar Cache Room + Dao: Orlando
+   - Documentar el uso de Glide cache para el manejo de imágenes. Orlando
+   - Documentar el uso de las rutinas para evitar ANRs. Orlando
+   - Micro Optimizaciones de Lint: Camila
+         
+3.4 Resultados de pruebas: Santiago
+    - Documentar los resultados de la estrategia de pruebas
 
-3.4 Ejecución de pruebas:
-   - **Santiago**: Preparar APK de entrega y ejecutar pruebas finales.
-   - **Orlando**: Consolidar reporte de resultados de pruebas Monkey y perfilamiento.
+3.4 Realizar entrega: Santiago
+   - Preparar APK.
+   - Realizar Release
+   - Realizar la entrega iteración 2
 
 ### 4. Próxima reunión
-Se programa una reunión para el jueves 16 de noviembre a las 8:00pm de manera virtual. Los objetivos serán:
+Se programa una reunión para el jueves 14 de noviembre a las 8:00pm de manera virtual. Los objetivos serán:
 - Revisión del progreso en optimización de desempeño.
-- Verificación de las pruebas realizadas.
+- Realizar un ejercicio de perfilamiento en equipo.
 - Planeación de la entrega final de la iteración 2.
 
 ---
 
-## Anexos
-![Mapa Mental de la Reunión](https://github.com/user-attachments/assets/your-uploaded-image-link)
+
