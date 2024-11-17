@@ -10,7 +10,7 @@ Se observa un Retained Size de 6025 bytes para la clase PerformerDetailActivity 
 2. Renderizado interface - consultar la información detallada de un artista
 Evitar el uso de Linear Layouts anidados para mejorar el rendimiento de carga de los elementos del detalle de un artista
 
-El detalle del análisis se documenta en los issues
+El detalle del análisis se documenta en los siguientes issues
 
 ## Detalle de los Issues Encontrados
 [[MOP-002]Uso de la memoria - consultar la información detallada de un artista](https://github.com/jcastanorios/MobileSoftEngineering/issues/107)
