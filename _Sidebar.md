@@ -46,7 +46,7 @@
 * Mejoras de Desempeño
   * [Almacenamiento Local room + dao](Almacenamiento-Local-room---dao)
   * [Buenas practicas para evitar ANRs - Uso de Corrutinas](Buenas-practicas-para-evitar-ANRs-‐-Uso-de-Corrutinas)
-  * [Buenas prácticas uso de Caching de imágenes ](Bitácora-Reunión1-‐-Semana2)
+  * [Buenas prácticas uso de Caching de imágenes ](Buenas-prácticas-uso-de-Caching-de-imágenes)
   * Microoptmizaciones 
       * [Ajustes de lint de Android](https://github.com/jcastanorios/MobileSoftEngineering/wiki/Ajustes-de-Lint-de-Android-%E2%80%90-Sprint-2)
       * Ajustes del resultado del perfilamiento - Buenas prácticas memoria 
