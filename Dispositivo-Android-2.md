@@ -3,7 +3,7 @@ Motorola One Zoom Pantalla de 6.4" AMOLED FHD+, procesador Snapdragon 675 con 4 
 
 ## Perfilamiento
 Se hace un perfilamiento con la herramienta Android Profiler y memoria (Analyze Memory Head Dump)
-![image](https://github.com/user-attachments/assets/f9d23e9b-e401-4c1b-b7a4-51bcccfd3fd1)
+![image](https://github.com/user-attachments/assets/4d71d3c2-0f5e-48b0-9cb0-f92450cb08c6)
 
 
 
