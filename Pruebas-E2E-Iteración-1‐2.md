@@ -13,7 +13,7 @@
   * No se encuentran Issues
 
 ## HU05 Consultar el listado de coleccionistas - Iteración 2
-  * [Video Prueba Automatizada]()
+  * [Video Prueba Automatizada](https://drive.google.com/file/d/1t46CmXyMTdIjFRIDUYNpE1gzP9NOUYly/view?usp=sharing)
   * No se encuentran Issues
 
 
