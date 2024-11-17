@@ -45,7 +45,7 @@
 * [DISEÑO DE ARQUITECTURA](Diseño-de-arquitectura)
 * Mejoras de Desempeño
   * [Almacenamiento Local room + dao](Almacenamiento-Local-room---dao)
-  * [Buenas practicas para evitar ANRs - Uso de Corrutinas](Bitácora-Reunión1-‐-Semana2)
+  * [Buenas practicas para evitar ANRs - Uso de Corrutinas](Buenas-practicas-para-evitar-ANRs-‐-Uso-de-Corrutinas)
   * [Buenas prácticas uso de Caching de imágenes ](Bitácora-Reunión1-‐-Semana2)
   * Microoptmizaciones 
       * [Ajustes de lint de Android](https://github.com/jcastanorios/MobileSoftEngineering/wiki/Ajustes-de-Lint-de-Android-%E2%80%90-Sprint-2)
