@@ -56,8 +56,8 @@
     * [Pruebas E2E](pruebas-E2E-Iteración-1‐2)
     * Perfilamiento - Análisis de Rendimiento
       * [Dispositivo Android 1](Dispositivo-Android-1)
-      * Dispositivo Android 2
-      * Dispositivo Android 2 
+      * [Dispositivo Android 2](Dispositivo-Android-2)
+      * [Dispositivo Android 3](Dispositivo-Android-3) 
 
      
 
