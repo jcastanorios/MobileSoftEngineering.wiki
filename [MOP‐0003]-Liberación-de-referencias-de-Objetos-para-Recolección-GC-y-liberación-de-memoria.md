@@ -1,0 +1,1 @@
+[MOP-0003] Liberación de referencias de Objetos para Recolección GC y liberación de memoria
