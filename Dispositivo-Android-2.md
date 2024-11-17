@@ -7,7 +7,7 @@ Se hace un perfilamiento con la herramienta Android Profiler y memoria (Analyze 
 
 
 
-Durante el análisis se centra en la gestión de la memoria y renderizado de interfaz. Se encuentran dos problemas:
+El análisis se centra en la gestión de la memoria y renderizado de interfaz. Se encuentran dos problemas:
 
 1. Uso de la memoria - consultar la información detallada de un artista
 Se observa un Retained Size de 6025 bytes para la clase PerformerDetailActivity en el perfil de memoria de Android Studio. Este valor la retención de objetos por referencia, por la actividad podrían persistir más allá de su ciclo de vida normal si no se gestiona adecuadamente.
