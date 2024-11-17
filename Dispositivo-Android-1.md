@@ -3,6 +3,6 @@
 
 ## Perfilamiento
 
-## Issues Encontrados
+## Issues Encontrados y Corregidos
 
 
