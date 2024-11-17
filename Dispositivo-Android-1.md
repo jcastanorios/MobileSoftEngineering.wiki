@@ -1,0 +1,5 @@
+# Tipo de Dispositivo
+
+
+# Perfilamiento
+
