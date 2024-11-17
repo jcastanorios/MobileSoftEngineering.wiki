@@ -16,7 +16,7 @@ Evitar el uso de Linear Layouts anidados para mejorar el rendimiento de carga de
 
 El detalle del análisis se documenta en los siguientes issues
 
-## Detalle de los Issues Encontrados
+## Detalle de los Issues Encontrados y Corregidos
 [[MOP-002]Uso de la memoria - consultar la información detallada de un artista](https://github.com/jcastanorios/MobileSoftEngineering/issues/107)
 
 [[MOP-001]-Renderizado interface - consultar la información detallada de un artista](https://github.com/jcastanorios/MobileSoftEngineering/issues/106)
