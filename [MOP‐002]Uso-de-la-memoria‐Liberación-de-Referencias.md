@@ -13,4 +13,4 @@ Se observa un Retained Size de 6025 bytes para la clase PerformerDetailActivity 
 
 
 ### Issues Corregidos.
-[MOP-002]Uso de la memoria - consultar la información detallada de un artista](https://github.com/jcastanorios/MobileSoftEngineering/issues/107)
+[[MOP-002]Uso de la memoria - consultar la información detallada de un artista](https://github.com/jcastanorios/MobileSoftEngineering/issues/107)
