@@ -1,13 +1,13 @@
 [MOP-0003] Liberación de referencias de Objetos para Recolección GC y liberación de memoria
 
-###Problema:
+### Problema:
 Los objetos de clase tipo Álbum no se están liberando adecuadamente para ser limpiados por el garbage collector. Lo cual causa crecimiento de memoria. Se identifica que en cada actualización de los datos de Album se crea una nueva instancia de AlbumAdapter. Esto reemplaza adaptador existente y puede causar retención innecesaria a los datos anteriores No se limpia el Adaptador en onDestroyView
 
-###Ajuste:
+### Ajuste:
 - Se usa una instancia persistente del adaptador y actualizar dinámicamente los datos de los álbum, cuando hayan cambios. De esta manera no se vuelven a crear un adaptador por cada llamado y generando múltimples instancias de Album
 - También se limpia adecuadamente el adaptador del fragmento, para que el Garbage Collector realice liberación de memoria.
 
-###Evidencias:
+### Evidencias:
 ![image](https://github.com/user-attachments/assets/f1bb4cee-a0e1-493d-923f-4f33a3c8e3c8)
 Como ejemplo se realiza perfilamiento y se liberan 8 objetos de tipo álbum
 ![image](https://github.com/user-attachments/assets/b7eb5781-801a-45a1-95a8-84304cee1389)
