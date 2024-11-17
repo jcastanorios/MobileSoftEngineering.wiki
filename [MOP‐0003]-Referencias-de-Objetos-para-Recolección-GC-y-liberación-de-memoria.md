@@ -12,7 +12,7 @@ Los objetos de clase tipo Álbum no se están liberando adecuadamente para ser l
 ![image](https://github.com/user-attachments/assets/d0d25748-4205-4fed-a666-825ba3eecda8)
 
 Como ejemplo se realiza perfilamiento y se liberan 8 objetos de tipo álbum
-![image](https://github.com/user-attachments/assets/1e9c71a8-8d2c-4a4d-bb64-96bb3a70c191)
+![image](https://github.com/user-attachments/assets/a679bf85-09b9-4ce9-88c9-f64f226a47da)
 
 
 
