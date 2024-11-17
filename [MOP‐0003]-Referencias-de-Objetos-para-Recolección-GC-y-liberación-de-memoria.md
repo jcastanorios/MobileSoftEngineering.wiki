@@ -17,10 +17,5 @@ Como ejemplo se realiza perfilamiento y se liberan 8 objetos de tipo álbum
 
 
 
-
-
-
-
-
 ### Issues Corregidos.
 [MOP-0003 Uso inadecuado de memoria por objetos de tipo Album](https://github.com/jcastanorios/MobileSoftEngineering/issues/110)
