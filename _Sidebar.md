@@ -44,6 +44,7 @@
 * [Sprint backlog](Sprint-2-Backlog)
 * [Estimación y planeación](https://uniandes-my.sharepoint.com/:x:/g/personal/j_castanor_uniandes_edu_co/Ec2jkcKuashMmJZFo_FDC2QBECpopZOjARPPE0bqoIwzZQ?e=wGK2ZW)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_alvarez112_uniandes_edu_co/EQmrwRpe9aFGkX5BcI_gE7UBgzqbpvcR08MLJmeWOrIgbw?e=ijbDoC)
+  * [Resultados Estrategia de Pruebas](Resultados-Estrategia-de-Pruebas-2)
 * Reuniones de seguimiento
   - [Bitácora-Reunión5-‐-Semana5](Bitácora‐Reunión5‐‐‐Semana5)
   - [Bitácora‐Reunión6‐‐‐Semana6](Bitácora‐Reunión6‐‐‐Semana6)
