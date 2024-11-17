@@ -44,7 +44,7 @@
 * [Sprint backlog](Sprint-2-Backlog)
 * [DISEÑO DE ARQUITECTURA](Diseño-de-arquitectura)
 * Mejoras de Desempeño
-  * [Almacenamiento Local room + dao](Bitácora-Reunión1-‐-Semana1)
+  * [Almacenamiento Local room + dao](Almacenamiento-Local-room---dao)
   * [Buenas practicas para evitar ANRs - Uso de Corrutinas](Bitácora-Reunión1-‐-Semana2)
   * [Buenas prácticas uso de Caching de imágenes ](Bitácora-Reunión1-‐-Semana2)
   * Microoptmizaciones 
