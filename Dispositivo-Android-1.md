@@ -1,8 +1,8 @@
-# Tipo de Dispositivo
+## Tipo de Dispositivo
 
 
-# Perfilamiento
+## Perfilamiento
 
-# Issues Encontrados
+## Issues Encontrados
 
 
