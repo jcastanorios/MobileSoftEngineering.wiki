@@ -59,6 +59,7 @@ Se establecen las siguientes prioridades para mejorar el rendimiento de la aplic
    - **HU05 - Consultar Listado de Coleccionistas**: Juan.
    - **HU03 - Consultar Listado de Artistas**: Camila.
    - **HU04 - Consultar Información detallada de un artista**: Santiago.
+
 3.3 Microoptimizaciones:
    - Perfilamiento. Se ejecutarán en tres dispositivos Android(Juan, Santiago y Orlando) y se reportarán los bugs como issues.
         - Definir la plantilla de los issues: **Juan**.````
