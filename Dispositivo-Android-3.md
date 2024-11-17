@@ -18,7 +18,7 @@ No se limpia el Adaptador en onDestroyView
 
 El detalle del análisis se documenta en los siguientes issues
 
-## Detalle de los Issues Encontrados
+## Detalle de los Issues Encontrados y Corregidos
 [MOP-0003 Uso inadecuado de memoria por objetos de tipo Album](https://github.com/jcastanorios/MobileSoftEngineering/issues/110)
 
 
