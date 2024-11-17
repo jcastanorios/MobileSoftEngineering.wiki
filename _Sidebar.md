@@ -54,9 +54,11 @@
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_alvarez112_uniandes_edu_co/EQmrwRpe9aFGkX5BcI_gE7UBgzqbpvcR08MLJmeWOrIgbw?e=ijbDoC)
   * [Resultados Estrategia de Pruebas]
      * [Ajustes de lint de Android ] (Bitácora-Reunión1-‐-Semana2)
+  - [Pruebas E2E](pruebas-E2E-Iteración-1‐2)
+  - [Perfilamiento](pruebas-E2E-Iteración-1‐2)
 * Reuniones de seguimiento
-  - [Pruebas E2E](ruebas-E2E-Iteración-1‐2)
-  - [Perfilamiento](ruebas-E2E-Iteración-1‐2)
+  - [Bitácora-Reunión5-‐-Semana5](Bitácora-Reunión5-‐-Semana5)
+  - [Bitácora-Reunión6-‐-Semana6](Bitácora‐Reunión4‐‐‐Semana6)
 
 
 #### Sprint 3
