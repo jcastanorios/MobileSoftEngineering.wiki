@@ -52,7 +52,7 @@
 * Estrategia de pruebas
   * [Documento Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_alvarez112_uniandes_edu_co/EQmrwRpe9aFGkX5BcI_gE7UBgzqbpvcR08MLJmeWOrIgbw?e=ijbDoC)
   * Resultados Estrategia de Pruebas
-    * [Ajustes de lint de Android](Bitácora-Reunión5-‐-Semana5)
+    * [Ajustes de lint de Android](https://github.com/jcastanorios/MobileSoftEngineering/wiki/Ajustes-de-Lint-de-Android-%E2%80%90-Sprint-2)
     * [Pruebas E2E](pruebas-E2E-Iteración-1‐2)
     * [Perfilamiento](pruebas-E2E-Iteración-1‐2)
 * Reuniones de seguimiento
