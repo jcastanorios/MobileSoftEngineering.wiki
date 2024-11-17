@@ -69,7 +69,7 @@ Se establecen las siguientes prioridades para mejorar el rendimiento de la aplic
    - Documentar el uso de las rutinas para evitar ANRs. Orlando
    - Micro Optimizaciones de Lint: Camila
          
-3.4 Resultados de pruebas: Santiago
+3.4 Resultados de pruebas: Orlando
     - Documentar los resultados de la estrategia de pruebas
 
 3.4 Realizar entrega: Santiago
