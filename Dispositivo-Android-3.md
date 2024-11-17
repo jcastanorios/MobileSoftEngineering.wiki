@@ -10,6 +10,7 @@ Se hace un perfilamiento con la herramienta Android Profiler y memoria (Track Me
 El análisis se centra en la gestión de la memoria. Se encuentran un problema:
 
 1. Uso inadecuado de memoria por objetos de tipo Album
+
 Los objetos de clase tipo Album no se están liberando adecuadamente para ser limpiados por el garbage collector. Lo cual causa crecimiento de memoria.
 Se identifica que en cada actualización de los datos de Album se crea una nueva instancia de AlbumAdapter.
 Esto reemplaza adaptador existente y puede causar retención innecesaria a los datos anteriores
