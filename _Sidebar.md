@@ -53,7 +53,7 @@
          * [[MOP-0003] Liberación de referencias de Objetos para Recolección GC](%5BMOP‐0003%5D-Referencias-de-Objetos-para-Recolección-GC-y-liberación-de-memoria)
          * [[MOP‐002]Uso de la memoria‐Liberación de Referencias](%5BMOP‐002%5DUso-de-la-memoria‐Liberación-de-Referencias) 
 * Estrategia de pruebas
-  * [Documento Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_alvarez112_uniandes_edu_co/EQmrwRpe9aFGkX5BcI_gE7UBgzqbpvcR08MLJmeWOrIgbw?e=ijbDoC)
+  * [Documento Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_alvarez112_uniandes_edu_co/ETdYBSyVI0BBlNABekCXmD0BLVGvFqZGbXOh81TyJrxOWA?e=QrCLK8)
   * Resultados Estrategia de Pruebas
     * [Ajustes de lint de Android](https://github.com/jcastanorios/MobileSoftEngineering/wiki/Ajustes-de-Lint-de-Android-%E2%80%90-Sprint-2)
     * [Pruebas E2E](pruebas-E2E-Iteración-1‐2)
