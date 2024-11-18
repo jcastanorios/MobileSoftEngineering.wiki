@@ -8,7 +8,7 @@ Adicionalmente, utilizar Room en una aplicación Android es la opción que más 
 * Permite que la aplicación pueda seguir operando en modo desconectado de Internet
 
 ### Evidencias en aplicación.
-1. Se implementan los objetos Dao para Album, Collector y Repository
+1. Se implementan los objetos Dao para Album, Coleccionista y Artista
 ![image](https://github.com/user-attachments/assets/acf71d2f-ef60-4573-b348-7be6e6960051)
 2. Implementación de Modelos con Dao
 
