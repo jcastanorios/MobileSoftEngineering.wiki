@@ -5,7 +5,7 @@
 En el diagrama podemos observar los siguientes elementos arquitectónicos:
 * Modelo Vista VistaModelo: Del tipo de estilo por capas se utiliza un estilo Modelo Vista VistaModelo. 
   El modelo se comunica con la Vista y la Vista con el Modelo, logrando independencia entre las capa
-* Repositorio: Se utiliza un repositorio que implementa un patrón de diseño fachada, para ofrecer servicios sin que las demás capas tengan el detalle de como se implementan.
+* Repositorio: Se utiliza un repositorio que implementa un patrón de diseño fachada, para ofrecer servicios sin que las demás capas tengan el detalle de como se implementan. El repositorio usara Adaptador de Servicio para consultas al Api o persistencia local con Dao
 * Adaptador de Servicio: Se utiliza un adaptador de servicio con la comunicación con el backend. Este adaptador implementa un patrón de diseño Singletón para que solo haya una entidad de comunicación por cada modelo.
 * Dao: Realizará persistencia de objetos en cache local mediante room
 ![image](https://github.com/user-attachments/assets/5b7d7d5a-072c-4da2-9e15-4e52951de088)
