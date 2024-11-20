@@ -80,7 +80,7 @@ El equipo revisa el alcance de la iteración 3. Se destaca que la entrega debe s
 El desarrollo de las historias debe estar finalizado el viernes 22 de noviembre, con el objetivo de realizar pruebas E2E el sábado 23 de noviembre.
 
 ### 5. Próxima reunión
-Se programa una reunión para el jueves 14 de noviembre a las 8:00pm de manera virtual. Los objetivos serán:
+Se programa una reunión para el jueves 21 de noviembre a las 8:00pm de manera virtual. Los objetivos serán:
 - Realización de retrospectiva Iteración 2.
 - Comentarios sobre los avances
 
