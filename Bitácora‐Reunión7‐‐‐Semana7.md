@@ -64,7 +64,7 @@ El equipo revisa el alcance de la iteración 3. Se destaca que la entrega debe s
 
 ## Actividades Clave
 1. **Pruebas de reconocimiento**:
-   - **Objetivo**: Realizar una práctica de pruebas de reconocimiento sobre ejecución sobre Release 2.0 del proyecto  para ganar experiencia para la ejecución en la Iteración 3.
+   - **Objetivo**: Realizar una práctica de pruebas de reconocimiento sobre Release 2.0 del proyecto  para ganar experiencia para la ejecución en la Iteración 3.
    - Responsables: **Juan**.
 
 2. **Documentación y Accesibilidad**:
