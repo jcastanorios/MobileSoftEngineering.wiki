@@ -21,7 +21,8 @@ Orlando Giovanny Solarte Delgado | o.solarte@uniandes.edu.co
 1. Revisión de alcance de la iteración 3 .
 2. Planeación de actividades.
 3. Asignación de compromisos.
-4. Próxima reunión.
+4. Acuerdos.
+5. Próxima reunión.
 
 ---
 
@@ -59,39 +60,30 @@ El equipo revisa el alcance de la iteración 3. Se destaca que la entrega debe s
   - HU06: Responsable: **Orlando**.
   - HU07: Responsable: **Santiago**.
   - HU08: Responsable: **Camila**.
-- **Análisis de desempeño**:
-  - Incluye pruebas de reconocimiento basadas en:
-    - **Aleatorias**.
-    - **Exploración sistemática**.
-  - Los resultados se reportarán como issues.
-
----
+- **Actualización de documento de Estrategia de pruebas**:  Responsable: **Orlando**.
 
 ## Actividades Clave
 1. **Pruebas de reconocimiento**:
    - **Objetivo**: Realizar una práctica sobre ejecución de pruebas de reconocimiento para ganar experiencia para la Iteración 3 sobre la versión final.
-   - Responsables: **Juan y Orlando**.
+   - Responsables: **Juan**.
 
 2. **Documentación y Accesibilidad**:
-   - Actualizar la bitácora del proyecto: **Orlando**.
+   - Realizar la bitácora de reunión: **Orlando**.
    - Leer documentación sobre accesibilidad: **Todos**.
 
 3. **Entrega**:
-   - Actualizar el tablero de actividades: **Orlando**.
+   - Actualizar el tablero de actividades: **Todos**.
+   - Realizar entrega: **Orlando** 
 
 ---
+### 4. Acuerdos.
+El desarrollo de las historias debe estar finalizado el viernes 22 de noviembre, con el objetivo de realizar pruebas E2E el sábado 23 de noviembre.
 
-## Próximas Fechas Clave
-- **Reunión retrospectiva**: Jueves 21 de noviembre, 8:00pm.
-- **Revisión y ajustes de accesibilidad**: Durante la semana.
-- **Finalización y entrega de la Iteración 3**: Por definir.
-
-### 4. Próxima reunión
+### 5. Próxima reunión
 Se programa una reunión para el jueves 14 de noviembre a las 8:00pm de manera virtual. Los objetivos serán:
 - Realización de retrospectiva Iteración 2.
 - Comentarios sobre los avances
 
-### 5. Acuerdos.
-El desarrollo de las historias debe estar finalizado el viernes 22 de noviembre, con el objetivo de realizar pruebas E2E el sábado 23 de noviembre.
+
 
 
