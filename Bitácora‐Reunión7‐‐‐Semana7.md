@@ -73,7 +73,7 @@ El equipo revisa el alcance de la iteración 3. Se destaca que la entrega debe s
 
 3. **Entrega**:
    - Actualizar el tablero de actividades: **Todos**.
-   - Realizar entrega: **Orlando** 
+   - Realizar entrega Semana 7: **Orlando** 
 
 ---
 ### 4. Acuerdos.
