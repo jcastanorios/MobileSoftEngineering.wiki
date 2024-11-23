@@ -66,8 +66,6 @@
   - [Bitácora-Reunión6-‐-Semana6](Bitácora‐Reunión6‐‐‐Semana6)
 
 
-
-
 #### Sprint 3
 * [Retrospectiva Iteración 2](Retrospectiva-Iteración-2)
 * [Sprint backlog](Sprint-3-Backlog)
@@ -81,7 +79,7 @@
       * [Ajustes de lint de Android]
       * Ajustes del resultado del perfilamiento - Buenas prácticas memoria 
 * Estrategia de pruebas
-  * [Documento Estrategia de pruebas]
+  * [Documento Estrategia de pruebas](https://drive.google.com/file/d/1D4NYojvPAMHvvnC6GvedtYEAZOg2MXYt/view?usp=sharing)
   * Resultados Estrategia de Pruebas
     * [Ajustes de lint de Android]
     * Perfilamiento - Análisis de Rendimiento
