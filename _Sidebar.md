@@ -42,7 +42,7 @@
 * [Retrospectiva Iteración 1](Retrospectiva-Iteración-1)
 * [Burndown-Chart-Iteración-1-‐-Velocidad-de-Sprint](Burndown-Chart-Iteración-1-‐-Velocidad-de-Sprint)
 * [Sprint backlog](Sprint-2-Backlog)
-* [DISEÑO DE ARQUITECTURA](Diseño-de-Arquitectura-Iteración-3)
+* [DISEÑO DE ARQUITECTURA](Diseño-de-Arquitectura-Iteración-2)
 * Mejoras de Desempeño
   * [Almacenamiento Local room + dao](Almacenamiento-Local-room---dao)
   * [Buenas practicas para evitar ANRs - Uso de Corrutinas](Buenas-practicas-para-evitar-ANRs-‐-Uso-de-Corrutinas)
@@ -72,7 +72,7 @@
 * [Retrospectiva Iteración 2](Retrospectiva-Iteración-2)
 * [Sprint backlog](Sprint-3-Backlog)
 * [Burndown-Chart-Iteración-2-‐-Velocidad-de-Sprint]
-* [DISEÑO DE ARQUITECTURA](Diseño-de-Arquitectura-Iteración-2)
+* [DISEÑO DE ARQUITECTURA](Diseño-de-Arquitectura-Iteración-3)
 * Mejoras de Desempeño
   * [Almacenamiento Local room + dao](Almacenamiento-Local-room---dao)
   * [Buenas practicas para evitar ANRs - Uso de Corrutinas](Buenas-practicas-para-evitar-ANRs-‐-Uso-de-Corrutinas)
