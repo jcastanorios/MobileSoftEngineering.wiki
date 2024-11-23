@@ -7,4 +7,4 @@
 
 
 ## Acciones
-![image](https://github.com/user-attachments/assets/1015ae04-3b1b-4b95-94df-7a84120a7aed)
+![image](https://github.com/user-attachments/assets/a09900a3-d3fb-4e09-854c-cd1d2b2e1634)
