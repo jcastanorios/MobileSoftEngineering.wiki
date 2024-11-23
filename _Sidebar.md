@@ -66,9 +66,24 @@
   - [Bitácora-Reunión6-‐-Semana6](Bitácora‐Reunión6‐‐‐Semana6)
 
 
+
+
 #### Sprint 3
 * [Retrospectiva Iteración 2](Retrospectiva-Iteración-2)
 * [Sprint backlog](Sprint-3-Backlog)
-* [Estimación y planeación](https://uniandes-my.sharepoint.com/:x:/g/personal/j_castanor_uniandes_edu_co/Ec2jkcKuashMmJZFo_FDC2QBECpopZOjARPPE0bqoIwzZQ?e=wGK2ZW)
+* [Burndown-Chart-Iteración-2-‐-Velocidad-de-Sprint]
+* [DISEÑO DE ARQUITECTURA](Diseño-de-Arquitectura-Iteración-2)
+* Mejoras de Desempeño
+  * [Almacenamiento Local room + dao](Almacenamiento-Local-room---dao)
+  * [Buenas practicas para evitar ANRs - Uso de Corrutinas](Buenas-practicas-para-evitar-ANRs-‐-Uso-de-Corrutinas)
+  * [Buenas prácticas uso de Caching de imágenes ](Buenas-prácticas-uso-de-Caching-de-imágenes)
+  * Microoptmizaciones 
+      * [Ajustes de lint de Android]
+      * Ajustes del resultado del perfilamiento - Buenas prácticas memoria 
+* Estrategia de pruebas
+  * [Documento Estrategia de pruebas]
+  * Resultados Estrategia de Pruebas
+    * [Ajustes de lint de Android]
+    * Perfilamiento - Análisis de Rendimiento
 * Reuniones de seguimiento
   - [Bitácora-Reunión7-‐-Semana7](Bitácora‐Reunión7‐‐‐Semana7)
