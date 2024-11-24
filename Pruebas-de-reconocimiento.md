@@ -12,7 +12,7 @@
 | **Nombre de la Aplicación**| `com.vinylsmobile`              | Nombre del paquete de la aplicación a probar.                                                                                                  |
 | **Número de Eventos**     | `100`                           | Durante la ejecución de la prueba, se generaron un total de **100 eventos aleatorios**.                                                                 |
 | **Semilla (Seed)**        | `1732583220022`                 | La semilla utilizada para garantizar que los mismos eventos se repitan en futuras ejecuciones.        |
-| **Activities Ejecutadas**  | `MainActivity, CollectionActivity, PerformerDetailActivity` | Se intentaron iniciar varias actividades de la aplicación durante la prueba. |
+| **Activities Ejecutadas**  | `MainActivity, CollectionActivity, PerformerDetailActivity` | Actividades de la aplicación relacionadas durante la prueba. |
 | **Tipo de Eventos**       | Toques, Gestos, Rotación        | Durante la prueba, se inyectaron eventos como toques (ACTION_DOWN, ACTION_UP), gestos de rotación y cambios entre actividades de la aplicación.                                           |
 | **Error Encontrado**      | `EACCES (Permission Denied)`    | Se encontró un error de permisos al intentar realizar un gesto de **flip**. Esto indica que el proceso no tenía acceso al dispositivo de entrada (`/dev/input/event0`). |
 | **Tiempo de Ejecución**   | `3382 ms`                       | El tiempo total de ejecución de la prueba fue de **3382 ms**, sin conexión a red móvil o Wi-Fi.                       |
