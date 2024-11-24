@@ -16,4 +16,6 @@
 | **Error Encontrado**      | `EACCES (Permission Denied)`    | Se encontró un error de permisos al intentar realizar un gesto de **flip**, indicando que el proceso no tiene acceso al dispositivo de entrada (`/dev/input/event0`). Events injected: 100 :Sending rotation degree=0, persist=false :Dropped: keys=0 pointers=0 trackballs=0 flips=2 rotations=0|
 | **Tiempo de Ejecución**   | `3382 ms`                       | Tiempo total de ejecución de la prueba 3382 ms, no existe conexión a red móvil o Wi-Fi.                       |
 | **Dispositivo en el que se realizó la prueba**|Motorola One Zoom - Android 10||
+|Evidencias|<img width="414" alt="image" src="https://github.com/user-attachments/assets/360e56f2-83dd-486d-b131-b2336e10b1f0">|
+
 
