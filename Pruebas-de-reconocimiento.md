@@ -7,9 +7,9 @@
 
 | **Parámetro**             | **Valor**                       | **Descripción**                                                                                                                                                    |
 |---------------------------|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Comando Ejecutado**      | `-p com.vinylsmobile -v 100`    | El comando ejecutado para iniciar el test. `-p` indica el nombre del paquete de la aplicación y `-v 100` indica que el Monkey Test generará 100 eventos.            |
-| **Nombre de la Aplicación**| `com.vinylsmobile`              | El nombre del paquete de la aplicación que está siendo probada.                                                                                                  |
-| **Número de Eventos**     | `100`                           | El Monkey Test generará un total de **100 eventos aleatorios** durante la ejecución de la prueba.                                                                 |
+| **Comando Ejecutado**      | `-p com.vinylsmobile -v 100`    |            |
+| **Nombre de la Aplicación**| `com.vinylsmobile`              | Nombre del paquete de la aplicación a probar.                                                                                                  |
+| **Número de Eventos**     | `100`                           | Número de eventos **100 eventos aleatorios** durante la ejecución de la prueba.                                                                 |
 | **Semilla (Seed)**        | `1732583220022`                 | La semilla aleatoria utilizada para generar la secuencia de eventos. Esto permite reproducir exactamente los mismos eventos si se vuelve a usar esta semilla.           |
 | **Actividades Lanzadas**  | `MainActivity, CollectionActivity, PerformerDetailActivity` | Durante la prueba, el Monkey intenta iniciar diferentes actividades dentro de la aplicación, como `MainActivity`, `CollectionActivity` y `PerformerDetailActivity`. |
 | **Tipo de Eventos**       | Toques, Gestos, Rotación        | Se inyectan eventos de toques (ACTION_DOWN, ACTION_UP), gestos de rotación y cambios entre actividades en la aplicación.                                           |
