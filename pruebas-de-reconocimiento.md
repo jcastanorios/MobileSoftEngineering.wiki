@@ -1,9 +1,6 @@
 # Prueba de Reconocimiento HU04 Consultar la información detallada de un artista
--- | --
-[HU04](https://github.com/jcastanorios/MobileSoftEngineering/wiki/HU04)	Consultar la información detallada de un artista
 
-En esta sección se presenta el informe detallado de una **Prueba Monkey** realizada sobre la aplicación **Vinylsmobile**. El objetivo de esta prueba es evaluar la estabilidad y el rendimiento de la aplicación mediante la simulación de interacciones aleatorias del usuario, como toques en la pantalla, gestos y cambios de actividad.
-
+Objetivo de la prueba: verificar y validar la estabilidad y el rendimiento de la aplciación a partir de monkey testing realizando interacciones aleatorias de acciones de usuario como cambios de actividad y toques en pantalla.
 ---
 
 ## Paso 1: **Parámetros de la Prueba**
