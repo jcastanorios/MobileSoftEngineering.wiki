@@ -3,7 +3,7 @@
 **Objetivo de la prueba:** verificar y validar la estabilidad y el rendimiento de la aplciación a partir de monkey testing realizando interacciones aleatorias de acciones de usuario como cambios de actividad y toques en pantalla.
 ---
 
-## Paso 1: **Parámetros de la Prueba**
+##**Informe de ejecución**
 
 | **Parámetro**             | **Valor**                       | **Descripción**                                                                                                                                                    |
 |---------------------------|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -16,10 +16,3 @@
 | **Error Encontrado**      | `EACCES (Permission Denied)`    | Se encontró un error de permisos al intentar realizar un gesto de **flip**, indicando que el proceso no tiene acceso al dispositivo de entrada (`/dev/input/event0`). |
 | **Tiempo de Ejecución**   | `3382 ms`                       | Tiempo total de ejecución de la prueba 3382 ms, no existe conexión a red móvil o Wi-Fi.                       |
 
-## Paso 2: **Descripción de los Resultados**
-
-### **Comando Ejecutado y Parámetros**
-El comando principal ejecutado para la prueba fue:
-
-```bash
--p com.vinylsmobile -v 100
