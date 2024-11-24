@@ -26,5 +26,5 @@ A continuación, se muestran algunas evidencias de la ejecución de la prueba.
 
 | **Evidencia 1** | | |
 |-----------------|-----------------|-----------------|
-| ![Evidencia 1](https://github.com/user-attachments/assets/360e56f2-83dd-486d-b131-b2336e10b1f0) | ![Evidencia 2](https://github.com/user-attachments/assets/360e56f2-83dd-486d-b131-b2336e10b1f0) | ![Evidencia 3](https://github.com/user-attachments/assets/360e56f2-83dd-486d-b131-b2336e10b1f0) |
+| ![Evidencia 1](https://github.com/user-attachments/assets/360e56f2-83dd-486d-b131-b2336e10b1f0) |
 ---
