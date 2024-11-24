@@ -24,16 +24,7 @@
 
 A continuación, se muestran algunas evidencias de la ejecución de la prueba.
 
-| **Evidencia 1** | **Evidencia 2** | **Evidencia 3** |
+| **Evidencia 1** | | |
 |-----------------|-----------------|-----------------|
 | ![Evidencia 1](https://github.com/user-attachments/assets/360e56f2-83dd-486d-b131-b2336e10b1f0) | ![Evidencia 2](https://github.com/user-attachments/assets/360e56f2-83dd-486d-b131-b2336e10b1f0) | ![Evidencia 3](https://github.com/user-attachments/assets/360e56f2-83dd-486d-b131-b2336e10b1f0) |
-
 ---
-
-## Resumen
-
-La prueba de **Monkey Testing** se ejecutó correctamente generando un total de **100 eventos aleatorios** en la aplicación **Vinylsmobile**. Se detectó un error relacionado con los permisos de acceso a eventos de entrada, lo que impidió la ejecución de algunos gestos, como el **flip**. Además, el dispositivo utilizado fue un **Motorola One Zoom** con **Android 10**, sin conexión a red.
-
----
-
-**Fin del Informe**
