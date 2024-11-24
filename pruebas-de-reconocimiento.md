@@ -1,4 +1,4 @@
-# Prueba de Reconocimiento HU04 | Consultar la información detallada de un artista
+# Prueba de Reconocimiento HU04 Consultar la información detallada de un artista
 -- | --
 [HU04](https://github.com/jcastanorios/MobileSoftEngineering/wiki/HU04)	Consultar la información detallada de un artista
 
