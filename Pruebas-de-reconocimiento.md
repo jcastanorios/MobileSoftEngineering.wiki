@@ -1,6 +1,6 @@
 # Prueba de Reconocimiento HU04 Consultar la información detallada de un artista
 
-Objetivo de la prueba: verificar y validar la estabilidad y el rendimiento de la aplciación a partir de monkey testing realizando interacciones aleatorias de acciones de usuario como cambios de actividad y toques en pantalla.
+**Objetivo de la prueba:** verificar y validar la estabilidad y el rendimiento de la aplciación a partir de monkey testing realizando interacciones aleatorias de acciones de usuario como cambios de actividad y toques en pantalla.
 ---
 
 ## Paso 1: **Parámetros de la Prueba**
