@@ -1,21 +1,39 @@
-# Prueba de Reconocimiento HU04 Consultar la información detallada de un artista
+# Prueba de Reconocimiento HU04 - Consultar la Información Detallada de un Artista
 
-**Objetivo de la prueba:** verificar y validar la estabilidad y el rendimiento de la aplciación a partir de monkey testing realizando interacciones aleatorias de acciones de usuario como cambios de actividad y toques en pantalla.
+**Objetivo de la prueba:** Verificar y validar la estabilidad y el rendimiento de la aplicación a partir de **Monkey Testing**, realizando interacciones aleatorias de acciones de usuario como cambios de actividad y toques en pantalla.
+
 ---
 
-##**Informe de ejecución**
+## Informe de Ejecución
 
 | **Parámetro**             | **Valor**                       | **Descripción**                                                                                                                                                    |
 |---------------------------|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Comando Ejecutado**      | `-p com.vinylsmobile -v 100`    |            |
+| **Comando Ejecutado**      | `-p com.vinylsmobile -v 100`    | El comando ejecutado para iniciar la prueba, que genera **100 eventos aleatorios** durante su ejecución.            |
 | **Nombre de la Aplicación**| `com.vinylsmobile`              | Nombre del paquete de la aplicación a probar.                                                                                                  |
-| **Número de Eventos**     | `100`                           | Número de eventos **100 eventos aleatorios** durante la ejecución de la prueba.                                                                 |
-| **Semilla (Seed)**        | `1732583220022`                 | semilla para volver a repetir los mismos pasos de la prueba        |
-| **Activities Ejecutadas**  | `MainActivity, CollectionActivity, PerformerDetailActivity` | |
-| **Tipo de Eventos**       | Toques, Gestos, Rotación        | Se inyectan eventos de toques (ACTION_DOWN, ACTION_UP), gestos de rotación y cambios entre actividades en la aplicación.                                           |
-| **Error Encontrado**      | `EACCES (Permission Denied)`    | Se encontró un error de permisos al intentar realizar un gesto de **flip**, indicando que el proceso no tiene acceso al dispositivo de entrada (`/dev/input/event0`). Events injected: 100 :Sending rotation degree=0, persist=false :Dropped: keys=0 pointers=0 trackballs=0 flips=2 rotations=0|
-| **Tiempo de Ejecución**   | `3382 ms`                       | Tiempo total de ejecución de la prueba 3382 ms, no existe conexión a red móvil o Wi-Fi.                       |
-| **Dispositivo en el que se realizó la prueba**|Motorola One Zoom - Android 10||
-|Evidencias|<img width="414" alt="image" src="https://github.com/user-attachments/assets/360e56f2-83dd-486d-b131-b2336e10b1f0">|
+| **Número de Eventos**     | `100`                           | Durante la ejecución de la prueba, se generaron un total de **100 eventos aleatorios**.                                                                 |
+| **Semilla (Seed)**        | `1732583220022`                 | La semilla utilizada para garantizar que los mismos eventos se repitan en futuras ejecuciones.        |
+| **Activities Ejecutadas**  | `MainActivity, CollectionActivity, PerformerDetailActivity` | Se intentaron iniciar varias actividades de la aplicación durante la prueba. |
+| **Tipo de Eventos**       | Toques, Gestos, Rotación        | Durante la prueba, se inyectaron eventos como toques (ACTION_DOWN, ACTION_UP), gestos de rotación y cambios entre actividades de la aplicación.                                           |
+| **Error Encontrado**      | `EACCES (Permission Denied)`    | Se encontró un error de permisos al intentar realizar un gesto de **flip**. Esto indica que el proceso no tenía acceso al dispositivo de entrada (`/dev/input/event0`). |
+| **Tiempo de Ejecución**   | `3382 ms`                       | El tiempo total de ejecución de la prueba fue de **3382 ms**, sin conexión a red móvil o Wi-Fi.                       |
+| **Dispositivo en el que se realizó la prueba** | `Motorola One Zoom - Android 10` | El dispositivo utilizado para ejecutar la prueba. |
 
+---
 
+## Evidencias
+
+A continuación, se muestran algunas evidencias de la ejecución de la prueba.
+
+| **Evidencia 1** | **Evidencia 2** | **Evidencia 3** |
+|-----------------|-----------------|-----------------|
+| ![Evidencia 1](https://github.com/user-attachments/assets/360e56f2-83dd-486d-b131-b2336e10b1f0) | ![Evidencia 2](https://github.com/user-attachments/assets/360e56f2-83dd-486d-b131-b2336e10b1f0) | ![Evidencia 3](https://github.com/user-attachments/assets/360e56f2-83dd-486d-b131-b2336e10b1f0) |
+
+---
+
+## Resumen
+
+La prueba de **Monkey Testing** se ejecutó correctamente generando un total de **100 eventos aleatorios** en la aplicación **Vinylsmobile**. Se detectó un error relacionado con los permisos de acceso a eventos de entrada, lo que impidió la ejecución de algunos gestos, como el **flip**. Además, el dispositivo utilizado fue un **Motorola One Zoom** con **Android 10**, sin conexión a red.
+
+---
+
+**Fin del Informe**
