@@ -13,10 +13,7 @@
 | **Semilla (Seed)**        | `1732583220022`                 | semilla para volver a repetir los mismos pasos de la prueba        |
 | **Activities Ejecutadas**  | `MainActivity, CollectionActivity, PerformerDetailActivity` | |
 | **Tipo de Eventos**       | Toques, Gestos, Rotación        | Se inyectan eventos de toques (ACTION_DOWN, ACTION_UP), gestos de rotación y cambios entre actividades en la aplicación.                                           |
-| **Error Encontrado**      | `EACCES (Permission Denied)`    | Se encontró un error de permisos al intentar realizar un gesto de **flip**, indicando que el proceso no tiene acceso al dispositivo de entrada (`/dev/input/event0`). Events injected: 100
-:Sending rotation degree=0, persist=false
-:Dropped: keys=0 pointers=0 trackballs=0 flips=2 rotations=0
-|
+| **Error Encontrado**      | `EACCES (Permission Denied)`    | Se encontró un error de permisos al intentar realizar un gesto de **flip**, indicando que el proceso no tiene acceso al dispositivo de entrada (`/dev/input/event0`). Events injected: 100 :Sending rotation degree=0, persist=false :Dropped: keys=0 pointers=0 trackballs=0 flips=2 rotations=0|
 | **Tiempo de Ejecución**   | `3382 ms`                       | Tiempo total de ejecución de la prueba 3382 ms, no existe conexión a red móvil o Wi-Fi.                       |
 | **Dispositivo en el que se realizó la prueba**|Motorola One Zoom - Android 10||
 
