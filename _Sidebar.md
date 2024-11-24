@@ -25,7 +25,7 @@
   - [Bitácora-Reunión-de-Estimación](Bitácora-Reunión-de-Estimación)
 * [Retrospectiva Inception](Retrospectiva-Inception)
 
-#### Sprint 1 
+#### Sprint 1 - Iteración 1
 * [Sprint backlog](Sprint-1-Backlog)
 * Reuniones de seguimiento
   - [Bitácora-Reunión3-‐-Semana3](Bitácora-Reunión3-‐-Semana3)
@@ -38,7 +38,7 @@
 * [Apk Sprint1](https://drive.google.com/file/d/1AeIdAReF9nUgXt6O6SWyGLFwhJqvhsqY/view?usp=sharing)
 
 
-#### Sprint 2
+#### Sprint 2 - Iteración 2
 * [Retrospectiva Iteración 1](Retrospectiva-Iteración-1)
 * [Burndown-Chart-Iteración-1-‐-Velocidad-de-Sprint](Burndown-Chart-Iteración-1-‐-Velocidad-de-Sprint)
 * [Sprint backlog](Sprint-2-Backlog)
@@ -66,7 +66,7 @@
   - [Bitácora-Reunión6-‐-Semana6](Bitácora‐Reunión6‐‐‐Semana6)
 
 
-#### Sprint 3
+#### Sprint 3 - Iteración 3
 * [Retrospectiva Iteración 2](Retrospectiva-Iteración-2)
 * [Sprint backlog](Sprint-3-Backlog)
 * [Burndown-Chart-Iteración-2-‐-Velocidad-de-Sprint]
