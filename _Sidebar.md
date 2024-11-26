@@ -88,5 +88,5 @@
   - [Bitácora-Reunión7-‐-Semana7](Bitácora‐Reunión7‐‐‐Semana7)
 
 #### Sprint 4
-* [Pruebas de reconocimiento](Pruebas-reconocimiento)
+* [Pruebas de reconocimiento](Pruebas-de-reconocimiento)
 
