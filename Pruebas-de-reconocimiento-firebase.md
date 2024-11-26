@@ -12,30 +12,6 @@
 
 <img width="1286" alt="image" src="https://github.com/user-attachments/assets/fe920dab-8d8a-4cca-bd06-109b0d85a08e">
 
-<img width="936" alt="image" src="https://github.com/user-attachments/assets/73207148-406e-47c6-9a3d-b009f3fbc3f8">
-
-
-
-
-
----
-
-## Resumen General
-| Métrica                      | Descripción                                |
-|------------------------------|--------------------------------------------|
-| **Versión de la APK**         | 1.0.0 (Ejemplo)                           |
-| **Fecha de lanzamiento**      | 2024-11-25                                 |
-| **Firebase Configurado**      | Sí                                         |
-| **Servicios habilitados**     | Firestore, Firebase Authentication, Crashlytics, etc. |
-| **Plataformas soportadas**    | Android (versión mínima 5.0)               |
-
-## Métricas de Uso
-| Métrica                      | Valor (Ejemplo)                           | Descripción                                |
-|------------------------------|--------------------------------------------|--------------------------------------------|
-| **Usuarios activos diarios**  | 3,000                                      | Promedio de usuarios activos por día       |
-| **Usuarios activos mensuales**| 25,000                                     | Promedio de usuarios activos por mes       |
-| **Instalaciones totales**     | 50,000                               
-
 
 
 
