@@ -1,5 +1,5 @@
 # Gráfico de Burndown Chart Iteración 2.
-![Burndown Chart Iteración 2](https://github.com/user-attachments/assets/3079b1dd-e5c7-497f-a6a0-1f6874d7424d)
+![Burndown Chart Iteración 2](https://github.com/user-attachments/assets/0e88d664-ab57-465c-9677-c943bbfc467e)
 
 
 ## Análisis
@@ -41,6 +41,7 @@ A medida que las ramas crecían, surgieron conflictos que fueron solucionados en
 ## Conclusiones
 1. Velocidad del equipo:
 En este sprint logramos completar 15 puntos de historia, lo cual consideramos un buen avance teniendo en cuenta los ajustes adicionales realizados.
+
 2. Lecciones aprendidas:
 - La importancia de planificar con modelos de arquitectura claros desde el inicio para evitar refactorizaciones mayores.
 - Revisiones regulares del código nos permiten identificar conflictos y posibles mejoras antes de integraciones finales.
