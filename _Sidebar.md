@@ -92,5 +92,5 @@
 * [Monkey para detalle artista](Pruebas-de-reconocimiento-monkey)
 * [Firebase para detalle álbum](Pruebas-de-reconocimiento-firebase)
 * [Accesibilidad](accesibilidad-firebase) 
-* [Rendimiento](rendimiento-firebase)
+* [Rendimiento](rendimiento-app-prueba-robo-firebase)
 
