@@ -16,7 +16,7 @@
   * [Video Prueba Automatizada](https://drive.google.com/file/d/1t46CmXyMTdIjFRIDUYNpE1gzP9NOUYly/view?usp=sharing)
   * No se encuentran Issues
 
-## HU05 Detalle de coleccionistas - Iteración 3
+## HU06 Detalle de coleccionistas - Iteración 3
   * [Video Prueba Automatizada](https://drive.google.com/file/d/1DNsiGQDaFzh1KngbnGIDlaNVwnA8jgQT/view?usp=sharing)
   * No se encuentran Issues
 
