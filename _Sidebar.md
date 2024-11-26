@@ -69,7 +69,7 @@
 #### Sprint 3 - Iteración 3
 * [Retrospectiva Iteración 2](Retrospectiva-Iteración-2)
 * [Sprint backlog](Sprint-3-Backlog)
-* [Burndown-Chart-Iteración-2-‐-Velocidad-de-Sprint]
+* [Burndown-Chart-Iteración-2-‐-Velocidad-de-Sprint](Burndown-Chart-Iteración-2-‐-Velocidad-de-Sprint)
 * [DISEÑO DE ARQUITECTURA](Diseño-de-Arquitectura-Iteración-3)
 * Mejoras de Desempeño
   * [Almacenamiento Local room + dao](Almacenamiento-Local-room---dao)
