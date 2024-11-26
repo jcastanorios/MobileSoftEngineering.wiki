@@ -8,7 +8,7 @@
 
 | **Parámetro**             | **Valor**                       | **Descripción**                                                                                                                                                    |
 |---------------------------|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Comando Ejecutado**      | `-p com.vinylsmobile -v 100`    | El comando ejecutado para iniciar la prueba, que genera **100 eventos aleatorios** durante su ejecución.            |
+| **Comando Ejecutado**      | `adb shell monkey -p com.vinylsmobile -v 100 -s 1732583220022`    | El comando ejecutado para iniciar la prueba, que genera **100 eventos aleatorios** durante su ejecución.            |
 | **Nombre de la Aplicación**| `com.vinylsmobile`              | Nombre del paquete de la aplicación a probar.                                                                                                  |
 | **Número de Eventos**     | `100`                           | Durante la ejecución de la prueba, se generaron un total de **100 eventos aleatorios**.                                                                 |
 | **Semilla (Seed)**        | `1732583220022`                 | La semilla utilizada para garantizar que los mismos eventos se repitan en futuras ejecuciones.        |
