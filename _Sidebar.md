@@ -86,6 +86,7 @@
     * Perfilamiento - Análisis de Rendimiento
 * Reuniones de seguimiento
   - [Bitácora-Reunión7-‐-Semana7](Bitácora‐Reunión7‐‐‐Semana7)
+  - [Bitácora-Reunión8-‐-Semana8](Bitácora‐Reunión8‐‐‐Semana8)
 
 ### Pruebas de reconocimiento
 * [Monkey para detalle artista](Pruebas-de-reconocimiento-monkey)
