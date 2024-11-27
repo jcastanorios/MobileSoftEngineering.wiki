@@ -1,6 +1,6 @@
 # Informe: Uso de Interfaces No SDK en la App
 
-## Problema: Se están utilizando **APIs no públicas** que no son compatibles con Android 9 (Pie) y versiones posteriores, lo que puede generar problemas de compatibilidad en dispositivos más recientes.
+Problema: Se están utilizando **APIs no públicas** que no son compatibles con Android 9 (Pie) y versiones posteriores, lo que puede generar problemas de compatibilidad en dispositivos más recientes.
 
 ### Interfaces No SDK Utilizadas
 
@@ -10,5 +10,5 @@
 | **DecorView y PhoneWindow**   | Clases internas relacionadas con la gestión de ventanas. No son públicas y pueden cambiar sin previo aviso, lo que genera vulnerabilidades.       | Reemplazar el uso de `DecorView` y `PhoneWindow` por clases estándar como `Window`, `View` y `Activity`. |
 
 ### Sugerencias
-- Realizar pruebas exhaustivas en dispositivos con **Android 9 (Pie)** y versiones posteriores.
+- Realizar pruebas en dispositivos con **Android 9 (Pie)** y versiones posteriores.
 - Asegurarse de que el código sea compatible con las versiones más recientes de Android para evitar problemas de compatibilidad en el futuro.
