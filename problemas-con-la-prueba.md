@@ -1,4 +1,4 @@
-# Informe: Uso de interfaces no SDK en tu app
+# Informe: issue uso de interfaces no SDK en app
 
 ## Se está utilizando **APIs no públicas** que no son compatibles con Android 9 (Pie) y versiones posteriores. Esto puede causar problemas de compatibilidad.
 
