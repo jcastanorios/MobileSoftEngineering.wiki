@@ -20,17 +20,18 @@ Orlando Giovanny Solarte Delgado | o.solarte@uniandes.edu.co
 2. Planeación de actividades.
 3. Asignación de compromisos.
 4. Acuerdos.
-5. Próxima reunión.
+
 
 ---
 
 ## Desarrollo de la reunión
 ![image](https://github.com/user-attachments/assets/042cc77b-41b2-4235-820c-c9087a6a8a05)
 
-
+---
 ### 1. Revisión de alcance de la iteración 3
 El equipo revisa el alcance de la iteración 3, incluyendo actividades como pruebas de reconocimiento, accesibilidad y análisis de desempeño. La entrega está programada para el sábado 30 de noviembre.
 
+---
 ### 2. Planeación de actividades
 
 #### Actividades principales
@@ -60,36 +61,24 @@ El equipo revisa el alcance de la iteración 3, incluyendo actividades como prue
 - **Entrega**:
 
   - Generar APK, entregar y realizar el release.
-  - Responsable: **Orlando** (entrega) y **Santiago** (release).
+  - Responsable: **Santiago**.
 
 - **Realizar la documentación de la bitácora**:
-  - Responsable: **Orlando*
+  - Responsable: **Orlando**.
 
 - **Actualización de estrategia de pruebas**:
   - Responsable: **Orlando**.
 
-### 3. Asignación de compromisos
-- **Coevaluación**: Realizada por todo el equipo.
-- **Burndown Chart Iteración 2 **: Actualización a cargo de **Camila**.
-- **Documentación**: Bitácora a cargo de **Orlando**.
+- **Burndown Chart Iteración 2**:
+  - Responsable: **Camila**.
 
-### Historias de Usuario
-- **Pruebas de Reconocimiento**:
-  - Documentar la ejecución y gestionar issues: **Juan**.
 
-- **Accesibilidad**:
-  - Camila será la responsable de las pruebas y ajustes necesarios.
+- **Coevaluación**:
+  - Responsable: **Todos**.
 
-- **Desempeño**:
-  - Responsables de perfilamiento según dispositivo.
- - Responsables: **Orlando**,**Santiago**,**Juan**.
 ---
-
 ## Acuerdos
 - La entrega final está programada para el sábado 30 de noviembre.
 - Las tareas asignadas deben completarse el sábado 30 de noviembre al medio día para realizar las pruebas finales y el release.
 
 ---
-
-## Próxima reunión
-Se programa una reunión para el lunes 2 de diciembre, con el objetivo de revisar el cumplimiento de las actividades de la iteración 3 y planificar la siguiente fase.
