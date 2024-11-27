@@ -1,11 +1,14 @@
-# Informe: issue uso de interfaces no SDK en app
+# Informe: Uso de Interfaces No SDK en la App
 
-## Se está utilizando **APIs no públicas** que no son compatibles con Android 9 (Pie) y versiones posteriores. Esto puede causar problemas de compatibilidad.
+## Problema: Se están utilizando **APIs no públicas** que no son compatibles con Android 9 (Pie) y versiones posteriores, lo que puede generar problemas de compatibilidad en dispositivos más recientes.
 
-### Interfaces no SDK usadas:
+### Interfaces No SDK Utilizadas
 
-|--------|----------|-----------|
-|CloseGuard        | Clase interna para detectar recursos no cerrados. No se debe usar|Alternativa para CloseGuard usar try-with-resources para manejar recursos.|
-|DecorView y PhoneWindow|Clases internas para gestión de ventanas. No son públicas y pueden cambiar sin previo aviso.|Reemplazar DecorView y PhoneWindow usar clases estándar como Window, View y Activity.|
+| **Componente**               | **Descripción**                                                                                                                                 | **Recomendación**                                                                                       |
+|------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
+| **CloseGuard**                | Clase interna utilizada para detectar recursos no cerrados. El uso de esta clase no está recomendado.                                            | Usar `try-with-resources` para manejar recursos de manera adecuada y evitar fugas de memoria.          |
+| **DecorView y PhoneWindow**   | Clases internas relacionadas con la gestión de ventanas. No son públicas y pueden cambiar sin previo aviso, lo que genera vulnerabilidades.       | Reemplazar el uso de `DecorView` y `PhoneWindow` por clases estándar como `Window`, `View` y `Activity`. |
 
-Sugerencias: Probar en Android 9 asegurarse de probar en versiones mas recientes de Android para evitar problemas.
+### Sugerencias
+- Realizar pruebas exhaustivas en dispositivos con **Android 9 (Pie)** y versiones posteriores.
+- Asegurarse de que el código sea compatible con las versiones más recientes de Android para evitar problemas de compatibilidad en el futuro.
