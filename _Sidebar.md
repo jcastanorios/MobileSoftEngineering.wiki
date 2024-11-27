@@ -93,5 +93,5 @@
 ### Firebase para detalle álbum 
 * [Accesibilidad](accesibilidad-firebase) 
 * [Rendimiento](rendimiento-app-prueba-robo-firebase)
-* [Problemas con la prueba](problemas-con-la-prueba)
+* [Problemas con la prueba](problemas-de-la-prueba)
 
