@@ -1,6 +1,6 @@
 ## Datos Generales
 - **Nombre del proyecto o tema**: Mobile Soft - Vinilos
-- **Fecha**: 19 de noviembre 2024
+- **Fecha**: 25 de noviembre 2024
 - **Hora**: 9:00pm a 10:00pm
 - **Lugar**: [Virtual-Huddle]
 - **Tipo de reunión**: [Ordinaria]
