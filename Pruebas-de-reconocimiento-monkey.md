@@ -19,3 +19,17 @@
 | **Dispositivo en el que se realizó la prueba** | `Motorola One Zoom - Android 10` | El dispositivo utilizado para ejecutar la prueba. |
 | **Evidencia** |![Evidencia 1](https://github.com/user-attachments/assets/360e56f2-83dd-486d-b131-b2336e10b1f0)|
 ---
+## Replicación de prueba en otro dispositivo
+
+**Objetivo de la prueba:** Replicar la prueba anterior en un segundo dispositivo para verificar el mismo comportamiento del **Monkey Testing**, usando el mismo valor semilla (Seed).
+
+## Diferencias en la Ejecución
+
+| **Parámetro**             | **Valor**                       | **Descripción**                                                                                                                                                    |
+|---------------------------|---------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Activities Ejecutadas**  |  | Actividades de la aplicación relacionadas durante la prueba. |
+| **Tipo de Eventos**       |        |            |
+| **Error Encontrado**      |     |  |
+| **Tiempo de Ejecución**   |   |   |
+| **Dispositivo en el que se realizó la prueba** | `` | El dispositivo utilizado para ejecutar la prueba. |
+| **Evidencia** ||
