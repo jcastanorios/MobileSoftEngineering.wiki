@@ -30,7 +30,6 @@
 | **Activities Ejecutadas**  |  | Actividades de la aplicación relacionadas durante la prueba. |
 | **Tipo de Eventos**       | Gestos, Toques, Rotación  |  Durante la prueba, se inyectaron eventos como toques (ACTION_DOWN, ACTION_UP), gestos de rotación y cambios entre actividades de la aplicación.    |
 | **Error Encontrado**      |  No se encontraron errores |  |
-| **Tiempo de Ejecución**   |   |   |
 | **Dispositivo en el que se realizó la prueba** | `Galaxy A54 5G - Android 14` | El dispositivo utilizado para ejecutar la prueba. |
 | **Evidencia** | 
 <img width="1403" alt="image" src="https://github.com/user-attachments/assets/8b8bce05-4c63-444d-80bb-c1047bbe2260">
