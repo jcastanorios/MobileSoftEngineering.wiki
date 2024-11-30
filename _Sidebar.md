@@ -76,7 +76,6 @@
   * [Buenas practicas para evitar ANRs - Uso de Corrutinas](Buenas-practicas-para-evitar-ANRs-‐-Uso-de-Corrutinas)
   * [Buenas prácticas uso de Caching de imágenes ](Buenas-prácticas-uso-de-Caching-de-imágenes)
   * Microoptmizaciones 
-      * [Ajustes de lint de Android]
       * Ajustes del resultado del perfilamiento - Buenas prácticas memoria 
 * Estrategia de pruebas
   * [Documento Estrategia de pruebas](https://drive.google.com/file/d/1D4NYojvPAMHvvnC6GvedtYEAZOg2MXYt/view?usp=sharing)
