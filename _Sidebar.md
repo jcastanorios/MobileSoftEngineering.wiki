@@ -91,7 +91,7 @@
 ### Pruebas de reconocimiento
 * [Monkey para detalle artista](Pruebas-de-reconocimiento-monkey)
 ### Firebase para toda la aplicación
-* [Accesibilidad](accesibilidad-firebase) 
+* [Accesibilidad](https://github.com/jcastanorios/MobileSoftEngineering/wiki/An%C3%A1lsis-de-accesibilidad) 
 * [Rendimiento](rendimiento-app-prueba-robo-firebase)
 * [Problemas con la prueba](problemas-de-la-prueba)
 
