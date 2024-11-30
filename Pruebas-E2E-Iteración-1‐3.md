@@ -20,4 +20,8 @@
   * [Video Prueba Automatizada](https://drive.google.com/file/d/1DNsiGQDaFzh1KngbnGIDlaNVwnA8jgQT/view?usp=sharing)
   * No se encuentran Issues
 
+## HU08 Comentar un álbum - Iteración 3
+  * [Video Prueba Automatizada](https://drive.google.com/file/d/1ngslHFabDRYXvHukHUcvrXJ800zWtv5b/view?usp=sharing)
+  * No se encuentran Issues
+
 
