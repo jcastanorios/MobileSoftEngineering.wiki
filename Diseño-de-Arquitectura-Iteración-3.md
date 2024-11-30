@@ -9,7 +9,8 @@ En el diagrama podemos observar los siguientes elementos arquitectónicos:
 * Adaptador de Servicio: Se utiliza un adaptador de servicio con la comunicación con el backend. Este adaptador implementa un patrón de diseño Singletón para que solo haya una entidad de comunicación por cada modelo.
 * Dao: Realiza persistencia de objetos en cache local mediante room
 ![image](https://github.com/user-attachments/assets/5b7d7d5a-072c-4da2-9e15-4e52951de088)
-![image](https://github.com/user-attachments/assets/a8f4db69-3764-4f51-aff1-069c90b61142)
+![image](https://github.com/user-attachments/assets/242cfc55-01df-422b-86d8-12ab61941c40)
+
    * Nota: Por simplicidad del modelo se muestran únicamente todo el detalle de las clases relacionadas con Álbum en las tres capas, estas serían las mismas clases y relaciones para el detalle de Artista y Colleccionsta
 
 
