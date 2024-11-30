@@ -80,7 +80,6 @@
 * Estrategia de pruebas
   * [Documento Estrategia de pruebas](https://drive.google.com/file/d/1D4NYojvPAMHvvnC6GvedtYEAZOg2MXYt/view?usp=sharing)
   * Resultados Estrategia de Pruebas
-    * [Ajustes de lint de Android]
     * [Pruebas E2E](pruebas-E2E-Iteración-1‐3) 
     * Perfilamiento - Análisis de Rendimiento
       * [Dispositivo Android 1](Dispositivo-Android-1-iteracion3)
