@@ -49,7 +49,7 @@
   * [Buenas prácticas uso de Caching de imágenes ](Buenas-prácticas-uso-de-Caching-de-imágenes)
   * Microoptmizaciones 
       * [Ajustes de lint de Android](https://github.com/jcastanorios/MobileSoftEngineering/wiki/Ajustes-de-Lint-de-Android-%E2%80%90-Sprint-2)
-      * Ajustes del resultado del perfilamiento - Buenas prácticas memoria 
+      * Ajustes del resultado del perfilamiento - Buenas prácticas memoria
          * [[MOP-0003] Liberación de referencias de Objetos para Recolección GC](%5BMOP‐0003%5D-Referencias-de-Objetos-para-Recolección-GC-y-liberación-de-memoria)
          * [[MOP‐002]Uso de la memoria‐Liberación de Referencias](%5BMOP‐002%5DUso-de-la-memoria‐Liberación-de-Referencias) 
 * Estrategia de pruebas
@@ -76,8 +76,8 @@
   * [Buenas practicas para evitar ANRs - Uso de Corrutinas](Buenas-practicas-para-evitar-ANRs-‐-Uso-de-Corrutinas)
   * [Buenas prácticas uso de Caching de imágenes ](Buenas-prácticas-uso-de-Caching-de-imágenes)
   * Microoptmizaciones 
-      * Ajustes del resultado del perfilamiento - Buenas prácticas memoria 
-        *[MOOP‐004‐Microoptimizacion‐MemoriaItemAlbumBinding](https://github.com/jcastanorios/MobileSoftEngineering/wiki/MOOP%E2%80%90004%E2%80%90Microoptimizacion%E2%80%90MemoriaItemAlbumBinding)
+      * Ajustes del resultado del perfilamiento - Buenas prácticas memoria
+         * [MOOP‐004‐Microoptimizacion‐MemoriaItemAlbumBinding](https://github.com/jcastanorios/MobileSoftEngineering/wiki/MOOP%E2%80%90004%E2%80%90Microoptimizacion%E2%80%90MemoriaItemAlbumBinding)
 * Estrategia de pruebas
   * [Documento Estrategia de pruebas](https://drive.google.com/file/d/1D4NYojvPAMHvvnC6GvedtYEAZOg2MXYt/view?usp=sharing)
   * Resultados Estrategia de Pruebas
