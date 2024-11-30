@@ -82,9 +82,10 @@
   * [Documento Estrategia de pruebas](https://drive.google.com/file/d/1D4NYojvPAMHvvnC6GvedtYEAZOg2MXYt/view?usp=sharing)
   * Resultados Estrategia de Pruebas
     * [Ajustes de lint de Android]
-    * [Pruebas E2E](pruebas-E2E-Iteración-1‐3)
+    * [Pruebas E2E](pruebas-E2E-Iteración-1‐3) 
     * Perfilamiento - Análisis de Rendimiento
       * [Dispositivo Android 1](Dispositivo-Android-1-iteracion3)
+      * [Dispositivo Android 2](https://github.com/jcastanorios/MobileSoftEngineering/wiki/Dispositivo-Android-2-%E2%80%90-Iteraci%C3%B3n-3)
 * Reuniones de seguimiento
   - [Bitácora-Reunión7-‐-Semana7](Bitácora‐Reunión7‐‐‐Semana7)
   - [Bitácora-Reunión8-‐-Semana8](Bitácora‐Reunión8‐‐‐Semana8)
