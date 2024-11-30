@@ -77,6 +77,7 @@
   * [Buenas prácticas uso de Caching de imágenes ](Buenas-prácticas-uso-de-Caching-de-imágenes)
   * Microoptmizaciones 
       * Ajustes del resultado del perfilamiento - Buenas prácticas memoria 
+        *[MOOP‐004‐Microoptimizacion‐MemoriaItemAlbumBinding](https://github.com/jcastanorios/MobileSoftEngineering/wiki/MOOP%E2%80%90004%E2%80%90Microoptimizacion%E2%80%90MemoriaItemAlbumBinding)
 * Estrategia de pruebas
   * [Documento Estrategia de pruebas](https://drive.google.com/file/d/1D4NYojvPAMHvvnC6GvedtYEAZOg2MXYt/view?usp=sharing)
   * Resultados Estrategia de Pruebas
